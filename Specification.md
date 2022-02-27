@@ -41,8 +41,8 @@ more of it.
 
 ## Documentation
 
-* GitHub https://github.com/Safecast/bGeigie-Raku
-* Slack channel: #bgeigie-raku
+* GitHub https://github.com/Safecast/bGeigieZen
+* Slack channel: #bgeigiezen
 
 ## Requirements
 
@@ -102,17 +102,17 @@ Service provider will need a hot air tool because most parts are surface mounted
 
 I receive a friendly, brightly colored box in the mail
 
-Inside the box is a letter from Safecat welcoming me to the Safecast community
+Inside the box is a letter from Safecast welcoming me to the Safecast community
 
 There are 4 labeled parts bags and instructions with pictures of the parts
 
-There’s a link on the instructions to a youtube video. I start the video and I’m welcomed again to the community and then explains to me everything in the box
+There’s a link on the instructions to a YouTube video. I start the video, and I’m welcomed again to the community and then explains to me everything in the box.
 
-I pull everything out of the box as it’s explained. Once i’m familiar with the parts I’m ready to assemble
+I pull everything out of the box as it’s explained. Once i’m familiar with the parts, I’m ready to assemble.
 
 I click the parts together and press the power button
 
-The device blinks red, blue, and yellow and there is a clicking sound, Yaay. I’m delighted with what a mad builder I am
+The device blinks red, blue, and yellow and there is a clicking sound, Yaay. I’m delighted with what a mad builder I am.
 
 The screen tells me to install the app on my smartphone. I do as instructed.
 
