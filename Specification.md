@@ -45,6 +45,8 @@ more of it.
 * GitHub https://github.com/Safecast/bGeigieZen
 * Slack channel: #bgeigiezen
 
+## Design Specification
+
 ## Requirements
 
 ### Must Have
