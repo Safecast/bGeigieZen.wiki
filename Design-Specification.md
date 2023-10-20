@@ -19,6 +19,44 @@ The colour scheme remains consistent throughout the design.
 * Grayed out = inactive, not present
 * Red = Error, including text on status line
 
+# Screen designs
+
+## Common elements on screens
+* Device ID number
+* SAFECAST and year identifier
+* Do not show the firmware version on screens; it should only be on something like the boot screen.
+
+
+## Drive mode
+Buttons
+* Right: When stopped logging, start logging; when logging, stop logging.
+* Centre: 
+* Left: Menu
+** Menu items: Drive, Survey, Fixed, Logs, Settings (the left button changes to "Close")
+
+**Layout**
+ **TBD**
+* NN CPM (compensated)
+* µSv/h
+* Bq/m2
+
+
+GPS
+* Longitude
+* Latitude
+* Altitude (m MSL)  _meters above mean sea level_
+* H. DOP
+* Date as YYYY/MM/DD
+* Time as HH:MM:SS
+* Satellites
+
+## Survey mode
+
+* µSv/h
+* CPM
+* Bq/m^2
+* Max µSv _(TBD: starting from when?)_
+* Cumulative dose µSv _(To Be Confirmed: cumulative, like a nuclear worker's dosimeter)_.
 
 # Errors 
 
