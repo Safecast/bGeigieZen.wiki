@@ -46,7 +46,7 @@ more of it.
 * Slack channel: #bgeigiezen
 
 ## Firmware Design Specification
-The firmware drives the built-in microcontroller module to make measurements and react to user input [[Firmware Design Specification | Firmware and user interface specification]]. The MCU is the M5Stack Core2 module (the original Core Basic is currently used in prototypes).
+The firmware drives the built-in microcontroller module to make measurements and react to user input [[Firmware and user interface specification | Firmware Design Specification]]. The MCU is the M5Stack Core2 module (the original Core Basic is currently used in prototypes).
 
 ## Requirements
 
