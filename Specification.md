@@ -45,7 +45,8 @@ more of it.
 * GitHub https://github.com/Safecast/bGeigieZen
 * Slack channel: #bgeigiezen
 
-## Design Specification
+## Firmware Design Specification
+The firmware drives the built-in microcontroller module to make measurements and react to user input [[Firmware Design Specification | Firmware and user interface specification]]. The MCU is the M5Stack Core2 module (the original Core Basic is currently used in prototypes).
 
 ## Requirements
 
