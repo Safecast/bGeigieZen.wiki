@@ -1,7 +1,6 @@
 
 # Safecast bGeigieZen
 
-#SCCHACK2018
 
 ## Summary
 
@@ -49,6 +48,17 @@ more of it.
 The firmware drives the built-in microcontroller module to make measurements and react to user input [[Firmware and user interface specification | Firmware Design Specification]]. The MCU is the M5Stack Core2 module (the original Core Basic is currently used in prototypes).
 
 ## Requirements
+####       GUI
+Color scheme consistent throughout the design
+* Gray_80% = Normal graphics, boxes and Text like menus, also if stale data (CPM etc.), status line
+* Yellow  = Active or fresh data
+* Grayed out = inactive, not present
+* Red status= Error, including text on status line
+* Green status = safe/correct
+* White  = active and correct data
+* Orange= warning
+* Shape should follow M5Satck Core outlines.
+
 
 ### Must Have
 
