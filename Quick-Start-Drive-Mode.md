@@ -32,3 +32,16 @@ The bottom status bar shows:
 The display is updated every 1 second. _(configurable??)_
 
 In Drive mode, the Zen logs to a file named according to the starting date and UTC time (24-hour) as "YYYY-MM-DD_HHMM.log". For example,  "2024-02-18_0845.log" is a file started February 18, 2024 at 6:45 PM (UTC). 
+
+TRY STUFF HERE
+
+1. Learn Basics
+   1. HTML
+   2. CSS
+   7. Javascript
+2. Learn One Framework
+   - React 
+     - Router
+     - Redux
+   * Vue
+   + Svelte
