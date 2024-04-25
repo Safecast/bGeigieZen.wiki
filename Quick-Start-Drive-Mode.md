@@ -19,7 +19,7 @@ The bottom status bar shows:
 * **Drive** Current mode
 * **_NN_%** Battery percentage remaining
 * **GM** for Geiger-Muller detector status. White means that the Zen is getting "clicks", red?? means that nothing is received from the detector.
-* **GPS_N_** GPS status and number of navigation satellites used for a navigation fix. More satellites give a more accurate position. The GPS receiver needs at least three satellites for a longitude-latitude position fix (2D) and four to add altitude. The colour indicates the age of the latest position fix:
+* **GPS**__*N*__ GPS status and number of navigation satellites used for a navigation fix. More satellites give a more accurate position. The GPS receiver needs at least three satellites for a longitude-latitude position fix (2D) and four to add altitude. The colour indicates the age of the latest position fix:
   * Green, the fix was updated every second
   * Orange, the fix is stale, and the last known position is shown also in orange.
 * **SD** The uSD card is inserted and the Zen is using it.
