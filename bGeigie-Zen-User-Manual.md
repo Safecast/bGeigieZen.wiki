@@ -8,6 +8,6 @@ Now that you have a working bGeigie Zen, you can now make measurements and contr
 
 * Start here! Initial configuration: uSD card and initial configuration [Initial Configuration](https://github.com/Safecast/bGeigieZen/wiki/Initial-Configuration)
 * Quick start: mobile logging [Quick Start: Drive Mode](https://github.com/Safecast/bGeigieZen/wiki/Quick-Start-Drive-Mode)
-* Quick start: fixed location
+* Quick start: fixed location [Quick Start: Fixed Mode](https://github.com/Safecast/bGeigieZen/wiki/Quick-Start-Fixed-Mode)
 * Operating modes and screens (more detailed)
  
