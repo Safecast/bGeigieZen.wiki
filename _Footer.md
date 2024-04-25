@@ -1,1 +1,1 @@
-bGeigie Zen User Manual (Firmware v3.1.1)
+bGeigie Zen Manual (Board v3.0.3, Firmware v3.1.1)
