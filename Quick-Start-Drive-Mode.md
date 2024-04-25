@@ -25,7 +25,7 @@ The bottom status bar shows:
 * **SD** The uSD card is inserted and the Zen is using it.
 * **WF** WiFi wireless networking. In Drive mode, _(How does it work in Drive mode??)_
 * **BT** Bluetooth connected. Currently this is not available.
-* **#5_NNN_** The Zen ID number
+* **#5**__*NNN*__ The Zen ID number
 * **_YYYY_/_MM_/_DD_** current date
 * **_HH_:_MM_** UTC time, derived from the GPS receiver or, if no GPS satellites are available, from the built-in real time clock chip.
 
