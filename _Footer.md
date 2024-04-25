@@ -1,1 +1,1 @@
-This is the footer
+bGeigie Zen User Manual (Firmware v3.1.1)
