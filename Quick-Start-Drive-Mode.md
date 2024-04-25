@@ -10,10 +10,10 @@ In the main display
 * Current dose rate in microsieverts per hour (uSv/h).
 * Counts per minute averaged over 5 seconds.
 * Navigation 
-..* Distance travelled (meters) and approximate current heading as 8 points of the compass, for example "Northwest".
-..* Latitude and longitude in degrees and decimals to 6 digits, as DD.dddddd. Positive numbers are east of the Prime Meridian, negative are west.
-..* Altitude, meters above sea level.
-..* Dilution of precision (DOP) is a figure of merit related to the uncertainty of the position fix. Lower numbers mean better accuracy. _(NEED BETTER WORDING??)_
+  * Distance travelled (meters) and approximate current heading as 8 points of the compass, for example "Northwest".
+  * Latitude and longitude in degrees and decimals to 6 digits, as DD.dddddd. Positive numbers are east of the Prime Meridian, negative are west.
+  * Altitude, meters above sea level.
+  * Dilution of precision (DOP) is a figure of merit related to the uncertainty of the position fix. Lower numbers mean better accuracy. _(NEED BETTER WORDING??)_
 
 The bottom status bar shows:
 * "Drive"
