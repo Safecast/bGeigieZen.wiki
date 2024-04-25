@@ -7,7 +7,7 @@ _Use ?? two question marks to flag Todos and open questions_
 Now that you have a working bGeigie Zen, you can now make measurements and contribute to the Safecast database. 
 
 * Start here! Initial configuration: uSD card and initial configuration [Initial Configuration](https://github.com/Safecast/bGeigieZen/wiki/Initial-Configuration)
-* Quick start: mobile logging [Quick Start: Drive Mode] Configuration](https://github.com/Safecast/bGeigieZen/wiki/Quick-Start-Drive-Mode)
+* Quick start: mobile logging [Quick Start: Drive Mode](https://github.com/Safecast/bGeigieZen/wiki/Quick-Start-Drive-Mode)
 * Quick start: fixed location
 * Operating modes and screens (more detailed)
  
