@@ -28,18 +28,20 @@ It must be edited on a desktop or laptop computer to provide the initial configu
 
 `version=3.1.1` The version follows the "Major", "Minor", "Patch" convention. In a Major revision, the device operation changes significantly over the previous major version. In a minor revision, there are minor changes to the way the device operates. In a patch, there are no visible changes but some software defects have been corrected.
 
-`device_id=5nnn` The device identification number. All Safecast bGeigie Zens have four digits, starting with '5'.
+`device_id=5nnn` The device identification number. Safecast bGeigie Zens are numbered 5001 to 5999.
 
 `api_key=20_CHARACTER_API_KEY` Safecast API key to submit measurements directly over the network. Obtain yours from the [Safecast API web pages](https://api.safecast.org/).
 
 `access_point_password=safecast` The password to log into the Zen configuration access point (leave as default).
 
-`wifi_ssid=MY_WIFI_NETWORK` The WiFi wireless network to connect to the Internet. This is the same network name that your laptop would use to connect. Note: for mobile use, make this network the "hot spot" from your mobile phone.
+`wifi_ssid=MY_WIFI_NETWORK` The WiFi wireless network to connect to the Internet. This is the same network name that your laptop or phone would use. Note: for mobile use, make this network the "hot spot" from your mobile phone.
 
 `wifi_password=MY_SECRET` The password the Zen requires to connect to the Internet through WiFi. This is the same password that your laptop or phone would use on this network.
 
 `alarm_threshold=0` The threshold of counts per minute (CPM) averaged over ?? seconds at which an alarm would sound. See the [Radiation Measurements](./Radiation-Measurements) page for details.
 
-`fixed_latitude=34.482730`
-`fixed_longitude=136.163640`
-`fixed_range=0.500000`
+`fixed_latitude=+-DD.dddddd` Latitude of location for Fixed mode operation, as degrees and up to 6 decimals, in the range +- 90 degrees. 
+
+`fixed_longitude=+-DDD.dddddd` Longitude of location for Fixed mode operation, as degrees and up to 6 decimals, in the range +- 180 degrees. 
+
+`fixed_range=0.500000` In Fixed mode operation, _(WHAT DOES THIS MEAN IN OPERATION??)_
