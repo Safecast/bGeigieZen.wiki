@@ -14,9 +14,11 @@ When the Zen starts up, it attempts to load its configuration information (see t
 * Check for uSD card
 A valid uSD card must be inserted in the card slot on the controller module. The card must be formatted in FAT32 format (typical DOS format) and have the SAFEZEN.TXT configuration file.
 
-If there is no uSD card in the slot, the Zen will show "SD card notification". Now, you have the option to continue in  minimal mode, or to load a card and restart. 
-  * In minimal mode, your Zen will display a warning highlighted in red "NO SD CARD INSERTED". It will still  measure radiation, acquire time and position from the GPS module but logging is not possible. 
+If there is no uSD card in the slot, the Zen will show "SD card notification". Now, you have the option to continue in  minimal mode, or to load a card and restart.
 
+In minimal mode, your Zen will display a warning highlighted in red "NO SD CARD INSERTED". It will still  measure radiation, acquire time and position from the GPS module but logging is not possible. 
+
+You can create a new SAFEZEN.TXT file on the SD card by first configuring the Zen through the access point (see _AP set up_), then writing the configuration to the SD card (see _Writing the new configuration_)
 
 ### Writing the new configuration
 In Settings > Options, navigate down to **Save to SD** and press Enter. The current configuration will be saved to the uSD card and you will see the confirmation message **CONFIG SAVED, Settings have been saved to SD!**
@@ -40,8 +42,8 @@ It must be edited on a desktop or laptop computer to provide the initial configu
 
 `alarm_threshold=0` The threshold of counts per minute (CPM) averaged over ?? seconds at which an alarm would sound. See the [Radiation Measurements](./Radiation-Measurements) page for details.
 
-`fixed_latitude=+-DD.dddddd` Latitude of location for Fixed mode operation, as degrees and up to 6 decimals, in the range +- 90 degrees. 
+`fixed_latitude=+-DD.dddddd` Latitude of location for Fixed mode operation, as degrees and up to 6 decimals, in the range +- 90 degrees. In the access point configuration menu, you have the option of using the last known location.
 
-`fixed_longitude=+-DDD.dddddd` Longitude of location for Fixed mode operation, as degrees and up to 6 decimals, in the range +- 180 degrees. 
+`fixed_longitude=+-DDD.dddddd` Longitude of location for Fixed mode operation, as degrees and up to 6 decimals, in the range +- 180 degrees.  In the access point configuration menu, you have the option of using the last known location.
 
 `fixed_range=0.500000` In Fixed mode operation, _(WHAT DOES THIS MEAN IN OPERATION??)_
