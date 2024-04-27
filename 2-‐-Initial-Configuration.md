@@ -1,20 +1,18 @@
-# Essential Zen configuration files and setup<a id="essential-zen-configuration-files-and-setup"></a>
-
 _(Issues here??)_
 * _(Is there a difference between cold start and hot start, other than for GNSS time to first fix ??)_
 * _(Can Fixed mode work if there is no SD card loaded?? If the NVRAM is good, is that enough information for Fixed mode??)_
 * _(MAX SIZE OF uSD Card in FAT32 format??)_
 
-Your Zen needs to know its ID number and some operating parameters, given in the file `SAFEZEN.TXT` from the SD card inserted in the card slot of the controller module. The essential configuration information is given below, in the contents of the SAFEZEN.TXT file.
+Your Zen needs to load its ID number and some operating parameters from the SD card inserted in the card slot of the controller module. The essential configuration information is given in the file `SAFEZEN.TXT`, which you must prepare before first use. The contents of the SAFEZEN.TXT file are given below.<a id="initial-zen-configuration-files-and-setup"></a>
 
 
-## 2.1 Startup configuration
+## 2.1 - Startup configuration
 When the Zen starts up, it attempts to load its configuration information from the SD card. If there is no card in the slot, the Zen will show "SD card notification" on screen. You have the option to continue in minimal mode (top right menu button), or to load a card and restart (top left menu button). 
 
 In minimal mode, your Zen will display a warning highlighted in red on the Drive and Survey mode screens, "NO SD CARD INSERTED". You can still measure radiation, acquire time and position from the GPS module, but logging is not possible. _(Fixed mode possible??)_
 
 
-## 2.2 Preparing the SD card 
+## 2.2 - Preparing the SD card 
 The SD card must be formatted as a FAT32 file system. You can edit the `SAFEZEN.TXT` file with a text editor, or use the Zen's built-in configuration Web server to create a new file.
 
 The SD card must be formatted as a FAT32 drive, the portable DOS format. Most new SD cards are already formatted but you may need to prepare yours with your operating system's disk formatting utility. Volumes larger than 2GB may give the controller trouble and you would need to partition the high capacity SD card to restrict the size of the volume. _(CHECK THIS??)_
