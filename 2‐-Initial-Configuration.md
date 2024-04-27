@@ -20,33 +20,33 @@ The SD card must be formatted as a FAT32 file system. You can edit the `SAFEZEN.
 The SD card must be formatted as a FAT32 drive, the portable DOS format. Most new SD cards are already formatted but you may need to prepare yours with your operating system's disk formatting utility. Volumes larger than 2GB may give the controller trouble and you would need to partition the high capacity SD card to restrict the size of the volume. _(CHECK THIS??)_
 
 
-## 2.3 Create or modify `SAFEZEN.TXT`
+## 2.3 - Create or modify `SAFEZEN.TXT`
 The file `SAFEZEN.TXT` is a plain text file and must be edited with a text editor. On Windows, use the standard Notepad application or try the free [Notepad++](https://notepad-plus-plus.org/) editor. On MacOS, use Textedit but make sure that you keep the file as a "plain text" document (see the top level menu Format > Make plain text). Do not use a document editor such as MS Word or Google Docs.
 
 While it is possible to write the `SAFEZEN.TXT` file from the built-in Zen configuration web server, the device ID must initially be written in the file. See the separate configuration section.
 
 
-## SAFEZEN.TXT file<a id="safezentxt-file"></a>
+## 2.4 - SAFEZEN.TXT file<a id="safezentxt-file"></a>
 
 The SAFEZEN.TXT file provides your Zen with its basic configuration. It can be edited on a desktop or laptop computer to provide the initial configuration, or it can be written from the Zen after configuring through the access point. Follow the procedure above that fits your situation.
 
 - **version**=3.1.1 The version follows the "Major”, “Minor”, “Patch” convention. In a Major revision, the device operation changes significantly over the previous major version. In a minor revision, there are minor changes to the way the device operates. In a patch, there are no visible changes, but some software defects have been corrected.
 
-- **device\_id**=5nnn The device identification number. Safecast bGeigieZens are numbered 5001 to 5999.
+- **device\_id**=5nnn The device identification number. Safecast bGeigie Zens are numbered 5001 to 5999.
 
 - **api\_key**=20\_CHARACTER\_API\_KEY Safecast API key to submit measurements directly over the network. Obtain yours from the [Safecast API web pages](https://api.safecast.org/).
 
 - **access\_point\_password**=safecast The password to log into the Zen configuration access point (leave as default).
 
-- **wifi\_ssid**=MY\_WIFI\_NETWORK The Wi-Fi wireless network to connect to the Internet. This is the same network name that your laptop or phone would use. Note: for mobile use, make this network the "hot spot" from your mobile phone.
+- **wifi\_ssid**=MY\_WIFI\_NETWORK The WiFi wireless network to connect to the Internet. This is the same network name that your laptop or smartphone would use. Note: for mobile use, make this network the "hot spot" from your mobile phone.
 
-- **wifi\_password**=MY\_SECRET The password the Zen requires to connect to the Internet through WiFi. This is the same password that your laptop or phone would use on this network.
+- **wifi\_password**=MY\_SECRET The password the Zen requires to connect to the Internet through WiFi. This is the same password that your laptop or smartphone would use on this network.
 
 - **alarm\_threshold**=0 The threshold of counts per minute (CPM) averaged over ?? Seconds at which an alarm would sound. See the [Radiation Measurements](https://github.com/Safecast/bGeigieZen/wiki/2%E2%80%90-Initial-Configuration/Radiation-Measurements) page for details.
 
-- **fixed\_latitude**=+-DD.dddddd Latitude of location for Fixed mode operation, as degrees and up to 6 decimals, in the range +- 90 degrees. In the access point configuration menu, you have the option of using the last known location.
+- **fixed\_latitude**=+-DD.dddddd Latitude of location for Fixed mode operation, as degrees and up to 6 decimals, in the range +- 90 degrees. In the web server configuration menu, you have the option of using the last known location.
 
-- **fixed\_longitude**=+-DDD.dddddd Longitude of location for Fixed mode operation, as degrees and up to 6 decimals, in the range +- 180 degrees. In the access point configuration menu, you have the option of using the last known location.
+- **fixed\_longitude**=+-DDD.dddddd Longitude of location for Fixed mode operation, as degrees and up to 6 decimals, in the range +- 180 degrees. In the web server configuration menu, you have the option of using the last known location.
 
-- **fixed\_range**=0.500000 In Fixed mode operation, (WHAT DOES THIS MEAN IN OPERATION??)
+- **fixed\_range**=0.500000 In Fixed mode operation, _(WHAT DOES THIS MEAN IN OPERATION??)_
 
