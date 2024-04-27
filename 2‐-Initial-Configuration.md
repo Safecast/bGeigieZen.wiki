@@ -26,9 +26,9 @@ The file `SAFEZEN.TXT` is a plain text file and must be edited with a text edito
 While it is possible to write the `SAFEZEN.TXT` file from the built-in Zen configuration web server, the device ID must initially be written in the file. See the separate configuration section.
 
 
-## 2.4 - SAFEZEN.TXT file<a id="safezentxt-file"></a>
+## 2.4 - Contents of the SAFEZEN.TXT file<a id="safezentxt-file"></a>
 
-The SAFEZEN.TXT file provides your Zen with its basic configuration. It can be edited on a desktop or laptop computer to provide the initial configuration, or it can be written from the Zen after configuring through the access point. Follow the procedure above that fits your situation.
+The SAFEZEN.TXT file provides your Zen with its basic configuration. It can be edited on a desktop or laptop computer to provide the initial configuration, or it can be written from the Zen after configuring through the access point. For the web server configuration, see [configuration web server](https://github.com/Safecast/bGeigieZen/wiki/Configuration-Web-Server).
 
 - **version**=3.1.1 The version follows the "Major”, “Minor”, “Patch” convention. In a Major revision, the device operation changes significantly over the previous major version. In a minor revision, there are minor changes to the way the device operates. In a patch, there are no visible changes, but some software defects have been corrected.
 
