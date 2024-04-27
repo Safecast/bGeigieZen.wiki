@@ -7,76 +7,23 @@ _(Issues here??)_
 
 Your Zen needs to know its ID number and some operating parameters, given in the file `SAFEZEN.TXT` from the SD card inserted in the card slot of the controller module. The essential configuration information is given below, in the contents of the SAFEZEN.TXT file.
 
+
 ## 2.1 Startup configuration
+When the Zen starts up, it attempts to load its configuration information from the SD card. If there is no card in the slot, the Zen will show "SD card notification" on screen. You have the option to continue in minimal mode (top right menu button), or to load a card and restart (top left menu button). 
 
-When the Zen starts up, it attempts to load its configuration information from the card. If there is no SD card in the slot, the Zen will show "SD card notification" on screen. You have the option to continue in minimal mode (top right menu button), or to load a card and restart (top left menu button). 
-
-In minimal mode, your Zen will display a warning highlighted in red, "NO SD CARD INSERTED". It will still measure radiation, acquire time and position from the GPS module, but logging is not possible. _(Fixed mode possible??)_
+In minimal mode, your Zen will display a warning highlighted in red on the Drive and Survey mode screens, "NO SD CARD INSERTED". You can still measure radiation, acquire time and position from the GPS module, but logging is not possible. _(Fixed mode possible??)_
 
 
 ## 2.2 Preparing the SD card 
 The SD card must be formatted as a FAT32 file system. You can edit the `SAFEZEN.TXT` file with a text editor, or use the Zen's built-in configuration Web server to create a new file.
 
-### SD card format
 The SD card must be formatted as a FAT32 drive, the portable DOS format. New SD cards are already formatted but you may need to prepare yours with your operating system's disk formatting utility. Volumes larger than 2GB may give the controller trouble and you would need to partition the large SD card to restrict the size of the volume. _(CHECK THIS??)_
 
+
 ## 2.3 Create or modify `SAFEZEN.TXT`
-You may create and edit the configuration file on a computer or with the built-in configuration web server.
+The file `SAFEZEN.TXT` is a plain text file and must be edited with a text editor. On Windows, use the standard Notepad application or try the free [Notepad++](https://notepad-plus-plus.org/) editor. On MacOS, use Textedit but make sure that you keep the file as a "plain text" document (see the top level menu Format > Make plain text). Do not use a document editor such as MS Word or Google Docs.
 
-### Edit `SAFEZEN.TXT` on a computer
-The file `SAFEZEN.TXT` is a plain text file and must be edited with a text editor. On Windows, try the free [Notepad++](https://notepad-plus-plus.org/) or use the standard Notepad application. On MacOS, use Textedit but make sure that you keep the file as a "plain text" document (see the top level menu Format > Make plain text). Do not use a document editor such as MS Word or Google Docs.
-
-### Write `SAFEZEN.TXT` from the Zen configuration system
-You can create a new SAFEZEN.TXT file on the SD card by first configuring the Zen through the access point then writing the configuration to the SD card. 
-
-### Set up the WiFi access point
-* Press the Menu button
-* Navigate to Settings and press Enter
-* Press Options
-* Navigate to Start Access Point
-
-Your Zen's built-in configuration server will appear in a new WiFi network as shown on screen. Connect from your computer or smartphone. If your browser flags the pages are not secure, ignore the warning and connect anyway. This is a captive web server and there is no connection to the Internet.
-
-_(To Do CONFIGURATION IN WEB SERVER HERE ??)_
-```
-[bGeigieZen 5004](http://192.168.5.1/)
-
-    [Device](http://192.168.5.1/device)
-    [Connection](http://192.168.5.1/connection)
-    [Location](http://192.168.5.1/location)
-    [Update firmware](http://192.168.5.1/update)
-    [Github](https://github.com/Safecast/bGeigieZen/)
-
-[Home](http://192.168.5.1/) / Device settings
-CPM Alert threshold
-When in fixed mode and CPM is above configured value, it will upload data more frequently
-Screen dims after... (in seconds)
-Set to 0 to disable screen dimming
-Screen turns off after... (in seconds)
-Set to 0 to disable turning the screen turning off
-Screen when off
-Screen is completely off
-Animated screensaver
-
-Big radiation value on display
-Value in uSv/h (micro Sievert per hour)
-Value in CPM (Clicks Per Minute)
-
-Logging options
-Start logging when entering screen
-Manually start logging (button)
-This is for drive and survey mode
-Create journal logs
-Don't create journal logs
-The journal log will contain all data lines regardless of which screen you're on
-Don't add invalid lines to log files (no GPS or incomplete GM values)
-Include invalid lines to log
-```
-
-
-### Writing the new configuration<a id="writing-the-new-configuration"></a>
-
-In Settings > Options, navigate down to Save to SD and press Enter. The current configuration will be saved to the SD card, and you will see the confirmation message CONFIG SAVED, Settings have been saved to SD!
+While it is possible to write the `SAFEZEN.TXT` file from the built-in Zen configuration web server, the device ID must initially be written in the file. See the separate configuration section.
 
 
 ## SAFEZEN.TXT file<a id="safezentxt-file"></a>
