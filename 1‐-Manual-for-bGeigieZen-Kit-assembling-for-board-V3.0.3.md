@@ -1,24 +1,11 @@
-# Manual for bGeigieZen Kit assembling for board V3.0.3<a id="manual-for-bgeigiezen-kit-assembling-for-board-v303"></a>
+Manual for bGeigieZen Kit assembling for board V3.0.3
 
-## General:<a id="general"></a>
+
+# General:
 
 The kit is an excellent tool for DIY learning. Assembly can take as little as 15-30 minutes, depending on your level of skill and experience with electronics. 
 
-**BEFORE YOU START:**
-
-Note that the LND\_7317 pancake sensor is very delicate. It has a thin mica covering on one face, inside which there is a partial vacuum. The mica is easily punctured. Should this occur, it will damage the tube irreparably. We recommend that you leave the pancake sensor in the box until you're ready to attach it.
-
-**IMPORTANT:** 
-
-Some kits are provided with a protective mesh screen already attached. Check the sensor in your kit now before you begin building. If the protective mesh screen has not yet been attached, please complete section…
-
-![](https://lh7-us.googleusercontent.com/inR8YOb2Vf37qLO8Z5ZQtrY9lK8vYeGJH9emTXi1Nz-pXHQs-DM73b17GRonhD9sYm0Pm35CzGuT8M3aI8lTZ_5gzo81qfsw94pZ84qbYZ2V3dfmUCg1oZhJ7zEKXIQZXnH4dRVpLUt5w196nGX71w)
-
-NOTE: This step is only necessary in cases where the sensor provided in the kit does not already have the screen mesh attached.
-
-The copper mesh cover should be attached to the pancake sensor so that it protects the membrane. We've found that a thin coat of clear acrylic nail polish carefully applied to the edge of the mesh works well as an adhesive. It can also easily be removed later if needed by using nail polish remover.
-
-Use clear nail polish or "nail top coat," without glitter or other anything like that in it. Only a thin coat is needed. You should apply it to the edge of the mesh because it's easier to handle than the sensor. Carefully position it on the sensor as shown in the photo, and press down on it lightly with your finger for a minute or so until the polish starts to set. Let it dry for about 5 minutes.
+Current board version V3.x.x is for firmware 3.x.x. And works with M5StackCore(gray only power up from the power switch. M5StackCore Black can be used but need to have the switch on AND the power button on the M5Stack core pressed), M5StackCore2 and M5Stack AWS.
 
 As with any project, take the time to prepare by gathering the necessary tools, clearing space, reading the manual, and turning off distractions before you start.
 
@@ -36,9 +23,9 @@ As with any project, take the time to prepare by gathering the necessary tools, 
 
 **TOOLS NEEDED:**
 
-- Nippers ((for cutting pin headers)
+- Nippers (for cutting pin headers)
 
-- Solder iron ((fine tip) 
+- Solder iron (fine tip) 
 
 - Solder (60/40)
 
@@ -50,64 +37,109 @@ As with any project, take the time to prepare by gathering the necessary tools, 
 
 **OPTIONAL PARTS:**
 
-- USC-C cable for programming/charging
+- USB-C cable for programming/charging
 
 - IPA (isopropyl alcohol) for cleaning up the flux from the soldering.
 
+**BEFORE YOU START:**
 
-## Index:<a id="index"></a>
+Note that the LND\_7317 pancake sensor is very delicate. It has a thin mica covering on one face, inside which there is a partial vacuum. The mica is easily punctured. Should this occur, it will damage the tube irreparably. We recommend that you leave the pancake sensor in the box until you're ready to attach it.
 
-- Current board version V3.x.x is for firmware 3.x.x. And works with M5StackCore(gray only power up from the power switch. M5StackCore Black can be used but need to have the switch on AND the power button on the M5Stack core pressed), M5StackCore2 and M5Stack AWS.
+**IMPORTANT:** 
 
-- ### **Parts check:**<a id="parts-check"></a>
+Some kits are provided with a protective mesh screen already attached. Check the sensor in your kit now before you begin building. If the protective mesh screen has not yet been attached, please complete section…
+
+![](https://lh7-us.googleusercontent.com/ihWrwwfUy4qVAyzgNzYxVQLSTKsz0lxDV-x8kt0MNpB42wbXNxUw-DBT-pHW3ZW06A8E89grLTuzVHRtePbKGS38ji5JIrc4o4MNJAeWH6-X3QaUHMHeCZhgQnugOOqCkbbT1J-aldQDQpsK41SGCg)
+
+NOTE: This step is only necessary in cases where the sensor provided in the kit does not already have the screen mesh attached.
+
+The copper mesh cover should be attached to the pancake sensor so that it protects the membrane. We've found that a thin coat of clear acrylic nail polish carefully applied to the edge of the mesh works well as an adhesive. It can also easily be removed later if needed by using nail polish remover.
+
+Use clear nail polish or "nail top coat," without glitter or other anything like that in it. Only a thin coat is needed. You should apply it to the edge of the mesh because it's easier to handle than the sensor. Carefully position it on the sensor as shown in the photo, and press down on it lightly with your finger for a minute or so until the polish starts to set. Let it dry for about 5 minutes.
+
+
+# Index:
+
+[**General: ****1**](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.ev6y6ceeuvzf)
+
+[**Index: ****3**](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.nk2bk7a29qoi)
+
+[● Parts check: 3](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.fdeut4am0d3)
+
+[● Remove the backplate of the M5Stack: 4](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.3dptvovfx7ou)
+
+[● Basic solder instructions: 5](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.4rbhq2jkl9o6)
+
+[● Solder the board with pins only. 5](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.6zfsmga3i84g)
+
+[● Prepare the next group of parts to be soldered (see picture below for the parts): 10](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.1g2hc7z39on)
+
+[● Prepare tube: 15](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.11pfw7ylkz7g)
+
+[● Connecting the cathode of the tube to the safepulse. 19](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.34m3u6hiq31y)
+
+[● Case Preparation: 20](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.sgk3eq7iwwa4)
+
+[● Case closure checks: 21](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.ccq39eqev3t)
+
+[Software install/M5Burner 22](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.zceocfr621qi)
+
+
+##
+
+# Kit assembling
+
+## Hardware bGeigieZen
+
+- ### **Parts check:**
 
 * Check if all correct parts and the correct counts are there.
 
 * All parts in picture below except the Pelican 1015 micro case, inner rubber liner, battery, and wireless charging pad.
 
-![](https://lh7-us.googleusercontent.com/epLZQycULg2pE0jKHZGC9Poy6cB1MuG9syh_LMAmWepuL5Bbnl9xt_bVOZ6emsvESbgMVUjeq9CYMqOjborDN2MrnBM_EwuaQWybqb-ZtWTgG0HgDvrpzLdIm5l560aaQzi4ZtHtcaUwTuEQ-jJJ6g)
+![](https://lh7-us.googleusercontent.com/BRuGi0n----oFyeG_LuVq4aIfcn70L92z5B4xuGK1FxgRacYdWUA4w7eMi_11W5KSKUf_pKYnxzUga5ZRcbNHvLpA9JA_e31sK7tR74GHLcH_qdz3b2PS8Qn_JgMeW0qz6GxZKFKJwdNWsc9C_rgcA)
 
 - M5StackCore(grey), Core2 and AWS versions can be used.
 
 .
 
-- ### **Remove the backplate of the M5Stack:**<a id="remove-the-backplate-of-the-m5stack"></a>
+- ### **Remove the backplate of the M5Stack:**
 
-- Picture Core1 (2 Hexagon socket countersunk head M3 screws)
+![M5Stack Grey - moduł deweloperski z czujnikiem 9-osiowym - ESP32](https://lh7-us.googleusercontent.com/PsNKrPtpOJtANITo9rOqXB4BPeOyhq-CScGtZtqPY_xHkmB6Zz2QBa8Q0rjQbmDctBYRMsSkSltM2CMH-8bHEGur4VnAk15v1Y43Oz3sQQkJU_4akHGrDVWYno_q5WwamY2ZpkFfssaLjioReTLomA "M5Stack Grey - moduł deweloperski z czujnikiem 9-osiowym - ESP32")Picture Core1 (2 Hexagon socket countersunk head M3 screws)\
+![](https://lh7-us.googleusercontent.com/orylP9mqnWa1nk9CBLi11_Ip1K-bRX6xZGA7QM4DfnjW8bk1o5T2vw88oJguNX2DNRev8DhjCQU8wdRnV_AlJ-yNo9v1zrrlopNcUVrppefqReAr800TlwBHoybo9zWp1TcWnvvioQoIv2QsjaZ16g)Picture Core 2 (4 Hexagon socket countersunk head M3 screws)\
+![](https://lh7-us.googleusercontent.com/05p-KbK2gdMs5I72-Pc_mEpNV6sAjpD8t8OSjD1XfMmI-8YbrMILjva-avnEoz53XurhJarYbQoKI4qLgakKNWNKGpxyx9YyAdEW7jUYC2PeOPeIPpx0L421UXFoZWiXKG2MuV3XOTDh3jFTOHeeXQ)Picture Core AWS (4 Hexagon socket countersunk head M3 screws)
 
-- Picture Core 2 (4 Hexagon socket countersunk head M3 screws)
+- Turn M5Stack upside down.
 
-- Core AWS((4 Hexagon socket countersunk head M3 screws):
+![](https://lh7-us.googleusercontent.com/58PhwjxExkdkA14-PNYuuM95YaSPX_5b4j1EEDL2iUkUEcBooMg2kMYQ-VyaKzMCfcYrYie-3l8Ik0LQLvbfrVsQweviShp6USp_PFetRPKLJj6sJybxfkPX-24qeC63VM4iC473tSi8j3kz4bKmNA)
 
-- Turn M5StackCore2 AWS upside down.
+Loosen the  hex screws with the hex key.
 
-![](https://lh7-us.googleusercontent.com/sqfnGLrRf9lnEKle8RG0ZfExzwxXNyhzZWf0Ns4dsOMEgyBnFfefJ7nQw3a6bDk52pLLDoG1g87GctYKrth-8OdJqQkUQxkRabDViUNKYpbJVf7COBKoiujrMg7zv_tYc-dzco3jCpIiZHWej6Qi-g)
-
-Loosen the 4 hex screws with the hex key.
-
-Locate the “screwdriver hole”![](https://lh7-us.googleusercontent.com/LFJ7sjgkHoE8o9Nb4-Azouzg-8flFkm_XV1D5EcF729-0cPkikjFT6V09CgDhuIvQrwf1f6tKQJSXsn4h2KFmHvorUhu-8Hdh4M-XmCgs_va1svqqbxI0b8XoEbiM-_NZszE3VcKul789w7_UhKllw)
+Locate the “screwdriver hole”![](https://lh7-us.googleusercontent.com/4dIXILUqa7C9QNRaACTdqGMXwiS4VKrBtEGKu5AS01qyKW7Hr1PE9D6Pr3jabVk38gQPwQOsOcIocLzTZcmizUL_uZjaJwtetvOeBrImQSV7m4QHcar_TvbPzlxLDMEmv4rMbqYu8I-fer4jW_qMEA)
 
 Put flat head screwdriver in the hole and rotate the screwdriver. The M5Stack will split.
 
-![](https://lh7-us.googleusercontent.com/jCZeCq6lnn-btuEKmwnUklWKCA_LyRsJUyAw6qksxS0XaijZ4gfT0d1kZ9OiicU90KO7sSQQY1-8UMAtrsqs07HMKs619UuYAsQvGK_re3y-YWvbS10acxNPLAdEx_Qzjz_DtUvHMMwd223J1i7FbA)
+![](https://lh7-us.googleusercontent.com/CnHDcI0m1IT4w1YXCoqTNiwojC9wQp2IKvggO6SArmlDdkGrKRnuoj_46WPXP-8Xn8yQX_P12JAg1SmGyfW05o1rEJgHHbu3eo5TxwG3KKVLUe7G091Ycq2Fczh_-TT9_LOYEb5Hee1VJCLi8g16mQ)
 
 Remove the backplate.
 
-![](https://lh7-us.googleusercontent.com/QNqJFnaAcUIRx-uMJ0W0RaUhMFtsGtfyfT4ptOal51AG5DbaDzjNp_iyTJCjU8B81L6KCukVzxSvm05C6ACQvdgt00sbajGbcpzbOgH3a6HLHPwm_9nuWbql9jrN7_HAxdTm3FWvXTr0olJskB8HnQ)
+![](https://lh7-us.googleusercontent.com/owMMOSyhbLHhSVQ5dI7GYsEwQx3Rl3732yFNkIjfaIsSNRBQ1QxYrH54HGIOTJbOXk3P1YP3WIpwvyfLzCMwJ7xP-YnCHQ3dQn5Osfmc-JYtbQGLB-3aWEaAHTX0J1DiYQWNKVavep0QJS0A8-am3Q)
 
-- ### **Basic solder instructions:**<a id="basic-solder-instructions"></a>
+Note: the backplate and the hex-screws won't be needed for this project.
+
+- ### **Basic solder instructions:**
 
 - Solder instructions video link.
 
 - First one pin align correct and then the rest of the pins.
 
-- Ground pins need longer heating to let the solder flow correctly.
+- Ground pins require longer heating to let the solder flow correctly.
 
 - First solder on the tip, then touch the pin and area.
 
 - Then add more solder till correct shape of the solder and pin (pictures)
 
-* ### **Solder the board with pins only.** <a id="solder-the-board-with-pins-only"></a>
+* ### **Solder the board with pins only.** 
 
   - Start with 2×15 pin connector
 
@@ -117,27 +149,27 @@ Remove the backplate.
 
     - Turn the board around while holding the 2×15 pin header. 
 
-    - Solder only one corner pin.![](https://lh7-us.googleusercontent.com/p0tg3jDbfNlk0_DyiUmJe0G_c94fvJpk7bIA0btG3agEVyX10Iqts37gEL1woo7rxFMoL7ARlHSxqhnWksGszP86_srJQYK52Ehop1qOa7OHpJnvagnrUDq4uxAv9w-LGfsEMO1Vfcw5NeiLRdPBDQ)
+    - Solder only one corner pin.![](https://lh7-us.googleusercontent.com/FiaTXmYrevuJxIf4X3Y3i3JaOwasbCqGvWBEXF_UX5gsaMEcVzOrRYzCI8K0xkdTVXSmi9gCu25KUl8Jh-OwkJSmzlbuQp3-BKe0FQzbuIkMc_WodSgw_tV0w8o9Kg3zHjTZ1-NO1uxV-bsi9YuHiA)
 
     - Check if alignment is correct. Solder last pin.
 
-    - ![](https://lh7-us.googleusercontent.com/6Vbn6y0rlKVCNsQbc1mWZe7AJYNoeDVhKCRIJeTHxzsmICteJxkfNb0HVjuxQGeslnvFZWkM7yotV-kO0TSF6Dpn5Y5kAdgbc5oQtaauO_hNH1Pxm-PiJo-JKvHinl2DAuvckEEGryi1C8j6sswmxw)
+    - ![](https://lh7-us.googleusercontent.com/lZoXxGQztIfoUi1u7ctJPaiDNourkXh2bvzJbmREaNS1exuZSd4Lvq-vjR6ltkgDri9tew6a4Fp9xBPJWTdLuJ4pTPu7o_ed6wdO_Qqq6TrFg_v1lS1aPANBoEV2jM7kOS3A4n-vwox1Ur4ks6OMBA)
 
     - Solder the between pins one by one.
 
-    - Split the 40pin 2.54 pitch pin header into smaller parts. See picture below:![](https://lh7-us.googleusercontent.com/gI75D_5t-axLyWVJWgduXve7dlyNkM7Ih7_U6-1Vjsk7YJ1-Xgoq8sTSh2AZsMgIDIw0Lxz2ozYI-SdwLfmdNX2Htr1gVbFELObqis8I3yH-OF-ldOkneu-6p3dVIT2T0WLAt72y11uRf_GZCE79HA)
+    - Split the 40pin 2.54 pitch pin header into smaller parts. See picture below:![](https://lh7-us.googleusercontent.com/LRwobt5NspjwOREhZAgr79dZz3zPnLa5ZAoWP8j_c1ORWOJi1882ues4UcCZzVrUuR1Y9be3ZR47vuW3cULagohVtl_gtCy2VHbHsIn1ujotwbdmMDF03qH-vH-mOOH2ByxQK1y1o9Hl_rIjOKc2KQ)
 
 - Keep the board with the bottom up. 
 
 - Place the 1×3 pin header in the safepulse or the Irover holes. Hold the board and turn it over. Solder one pin. 
 
-- ![](https://lh7-us.googleusercontent.com/6VFAaMD21uMWaFeCS2lUWVjJOYvjmQIdcLsyZUlswIL2BXEZAtgWWQTGsufA-oCuUTfPSibMH-JOsAvOsK9zg9tEj2DM_NJKjse2jUOz1dWOr0Q-h7xlpAjXytHIKbkJSu0MKGpNN_Aq0YJDYuv8oQ)
+- ![](https://lh7-us.googleusercontent.com/fHH5wMrYssnodYwT0qYzHzF5h_D4MOAO_7ZOG0-VpkF7DtOoRvSQ-Qdmg-39pCbKJIo1vgNpPIgBqoX9aZvZshJWq7Kt7-JlJ7rw3V9086F0WNdOTDK_yLcQrHRFZsqzuLtV_n63IA0kZOF0fP7zGg)
 
 - Check alignment (needs to be 90 degree with the board). Picture needed. If alignment is good, solder the rest of the pins.
 
 -
 
-- Turn the board with the bottom up again. Place the 1×2 pin header for the safepulse (not for the Irover):![](https://lh7-us.googleusercontent.com/2VvK3Vv7sVr38gg-qsIS0Lbs2Fx9WsIVays4qpCFYqNANwfqWMpEBykMYYamOhx_K1rdOT-r49OJuqCv-ldAq6d5oCrR_v-XSNX5ezTLKFh7mhNT6tRFLzyHS3zA2ghqSlHzPzGmHEyu3brcKVfO1g)
+- Turn the board with the bottom up again. Place the 1×2 pin header for the safepulse (not for the Irover):![](https://lh7-us.googleusercontent.com/00Ydy5mzID6dWL0GmF-QjangA3-u0ZeAdRgquwB03Tvy9acKyLft3rljyiiLM1HWqb4KltYX4flFF40YdwQKy3-EHtHxFe8PYK3WPebW-ZgRCU5SpE4Xb6kQ2KCmkBsaEOnORr3wF2l9ojLhFvPBDA)
 
 - Turn the board with the top-up.
 
@@ -145,11 +177,11 @@ Remove the backplate.
 
 - Flip the board while holding the pin header for the GPS
 
-- Solder one pin of the 6 pin header.![](https://lh7-us.googleusercontent.com/4goAvu8uNwRZHh3uvg1oTVB3yHW9Qj6YR2Ldk6xGEyH2PSIW6NQBk5n8P6zZv_S2AlTE_nNHnfImNtBq5aH7yWVYbPHi1mU4VFk6jHvchuVXcXpal0-PVkl_yI2Dz5SAp8U1pjluf68EOwyTFG_hFA)
+- Solder one pin of the 6 pin header.![](https://lh7-us.googleusercontent.com/wujdGH2YCVgXB-88KPJBUE3_E6ZJblmF52f4SJ9qBnsKFFOvNmHS5L3ekuS3CkUJcPUaKAHOgqCo14rbwEGcYOCjRVbhNOvv9F10iR8krZyGvAMEAWiMkoCsHcvESAfN7NOfVCPVOjDziT87cHOV-w)
 
 - Check if the header is placed correctly.
 
-- ![](https://lh7-us.googleusercontent.com/E4h9tN6BFMZHb-f67qI_tNRbsjvOItjD1RpPZ7jfjjmHvAHZ7xJHDts2m_D4JtI_OS1mgY57sj-uPqyWv6SMdVp6RFIigfb3F8VkDpApqqVOLXJxOXbTcHJasGWz2ryVfevSw6-WyS9d2cWvRGCdfQ)
+- ![](https://lh7-us.googleusercontent.com/qSa79t01QyBn3sFSgZN2zPQCwmBtZdcagXN01uX21PffLHrh2v_3TNsznFfAJRhC5464WPOQML90ndjw2rYoS9JnX5JIqfPwNjAReQUuyi8qgfvpDfsP0veb8h7gt16KX6jFYNndIec-k6XzYclTrw)
 
 - Solder the rest of the pins
 
@@ -157,216 +189,216 @@ Remove the backplate.
 
 - Insert the single pins (6) for the 4056 charger in the holes (do not solder yet)
 
-- ![](https://lh7-us.googleusercontent.com/hcVm6ZjaSav-Oc5_tBPa5MTJlhjxI4OEx_wnyDSUEuB_5Bo9beNqNLp5W5nm58uakTNzCm9o1LzkHyw2yQOrc_6Ci4eDWXJvyYkhXsKHdMyMoikyDOaSnxCoF-pFVDWTHxi3MISul1Y7fFwtPwU9ew)
+- ![](https://lh7-us.googleusercontent.com/kw85QNbcL3cjWV0R20Xj-JcCEy2YkoAbMoXtxC8Gq9qGcGOfOzuLvmLFe0YngTtPSO9AsdwEGEwoUBGfUCRM_CXj1FusA921pKyfps8TE2rEiupswsLX_2W3CSyFvh8O6m01HJe9rRejEuGzKueQSg)
 
 * Place the 4056 charger on the pins
 
-* ![](https://lh7-us.googleusercontent.com/2jW9JyMWZ9wGzYS2sLG5CNlI0aH5C6oxUsXqW_Lco3DeYY21JT33rTo-33acyzmPM67_RB3KGOECjKWpF5LUbkhW2SxohPh9YtObq5TdvWE02LtODH3hcbY44GS9Kcq-8Fh2JKU3MNOVWgk0l_HgUg)
+* ![](https://lh7-us.googleusercontent.com/1l58gzBpkXM3s2WTqCZjboig3Fj1X1OdSbgLcBBBLa5kLnIhNHv4h-EYP8U9m9l9pWZveclVcUltEgU3X2nQjezWJJOlHtBTL0ZY2SlRG5mlKRIGUE6nJzQpqG9BoQcHfrwyeajxG7gGY68xixIPSg)
 
 * Solder 6 pins of the 4056  
 
-* ![](https://lh7-us.googleusercontent.com/QLXw7bJJqz7Acle3UA_si_1fLYMbUS4kO61DSfhyVfGFx_zof_p7o8vZ-SiSFWC32k6cZTCeN3DjC_7f-aoS7OEaFjYrnu7_x-irVHS4nUMBnR2UxZ-43a1jQ7NjGlckWfDfAcxcBdwC7BkGg-uIMw)
+* ![](https://lh7-us.googleusercontent.com/qHazGGM1NlkHPcXgMjWM4sYeazmBprbG6Mj7UmhXQFdx2qEETOStP_42U-6kNUS9KZhoMuPtl6l33rAFjLwG1efd0nm2YussoUn9BxQrvqFDRkf82b9onzVjyQv1PfJ43YmYpG7IxFNRU4p5e86-4Q)
 
 * Hold the 4056 board and the main board and flip it bottom side up
 
 * Solder the bottom pins of the 4056
 
-![](https://lh7-us.googleusercontent.com/c9mU0dPw0kuJ-TLgzojXr6JKb8Hwg-39-ipsrdS_dOnkh4PLN7mvtjJMUBBi_LRWvk0myrEk1oUZPwob2hQfhi4XgbkmIk0HpOYwWobIRt0eYf1bY45aprk7BIofY1klm_QDzpI1FXviGLtt84tQFw)
+![](https://lh7-us.googleusercontent.com/frE-u_TRSyXffjZ1pzkcqoUV_76BLcZXg5Ohmau5-viXD1xq0bn_CFtQ6xBV9QxboB0TFE_229vLmT3lFOd-HC9QD3_K8uQUpbA0TC61lFZsKZf621DhshdeVX1KOJ64XE1QXP5nsAJ6WtYDdYkkHw)
 
-- ### **Prepare the next group of parts to be soldered (see picture below for the parts):**<a id="prepare-the-next-group-of-parts-to-be-soldered-see-picture-below-for-the-parts"></a>
-- ### ****![](https://lh7-us.googleusercontent.com/eFncqzgvWM86RvLBhr6IOlZ9H3-ORiL6QygqZLpnassCi49SH94BboOEo1zVq1je0-VMRfX3jbvODyT0caK4c3Kv5m1YBt6gRLmOdofzAy1mQ0nhaabv2YVlE-WMe0DGsJsdGTUuf5m6NhV8HTQjhw)****
+- ### **Prepare the next group of parts to be soldered (see picture below for the parts):**
 
-* Install the Safepulse![](https://lh7-us.googleusercontent.com/7tCjXsq0XTTYDUZFOQJWFszDghk6Cv7h1PLDmUSKJaEFA8UBXHXz5DBAkPuY4Vf73aJw3I0ubeQ0WBOIcomcWRtDdpB02oafC6Go9T9SZ-TnRwBCxYZ0vSjj4tOCl9iFYwbLpl5fNNKr9d_cB1XeVg)
+- ![](https://lh7-us.googleusercontent.com/BBCGmjkAu6vigJMM3aTNaZMyo_aY5E-1j0m2BUSaErhlU4aepDhsiyg8v91kMJwlTb-WBjr4yre4KPi2ZrYybNmkoQmmcDrpUcyEgd31PcCkLirTS_GHqE7xtk6JEWwb9R1YPmLFgzvfpVmQo-DY8Q)
 
-* Solder the pins of the Safepulse![](https://lh7-us.googleusercontent.com/FFuiJoblcxgyf3XCE_2a64xJsnjumzhbYdY5wKriJPr0lIiv-RFQSpy7wVm6LhLOB4yJKzW3-HWMmO2AMB9FgxzyD4sxR8xh8PQa-XecCY64CacwUOmXL16WOLPJKdaT9m1m5cCBtrqojq9q4ez53g)
+* Install the Safepulse![](https://lh7-us.googleusercontent.com/n_1zsi6aJFD1xeeBSVFWSnWNsj8luYqhfcRK5M3t2mnCHJXfITgUgtuHVZvkbVpQ1m8a7VAxJGUqrHNRhrF3PpaOgvO0RGkeTwtedaSv8ZoD9pMjp7AgIyud6kux-Il5Pt4UZlXeEv8mhyWdQI6mIQ)
+
+* Solder the pins of the Safepulse![](https://lh7-us.googleusercontent.com/ETM268gwh6pl3LcTKusGSo9YQNE-_jdBsir50100ZnnKxjKE0tVXRUeBwPKNqpN-BsE5z4mBeUYCantPNQBaLKRxiKXLbH63e6VOK2spuGFullghXMC06L4bZrmnZO_TMJbi2kF8Y_s88C2XYMG2Kg)
 
 * Solder  the wire for the connector of the anode (red). First strip, then put though the hole and then solder.
 
-![](https://lh7-us.googleusercontent.com/5K8f6K6GEbMcMrelw2YoyvVkAAvw2PNl77LIObRY-VpFBU0w81Tx9De2RLSIiH79oBpv3ZLLiTMPYEUQYFBsk0A7ncDiCkWYeDMULq8MmKOfB9blF3KGrPrB6woiuD5bGEgIBihG4R-h1kRAKNzdzA)
+![](https://lh7-us.googleusercontent.com/qK3ZxHH20IMrrTdyge9Rq-d2AehKXWgm2b2_xmpGIYwy3HkmaKffUu_TnEhakWRIPmhrml43mdMOV4f1zdp2es96AEpxwVG7A6P55rJ3wUKjtgIUJ808irkXlKqCZLbQho6Cp_HP3J2QxII49Ed10g)
 
 - Put the board with the top side up.
 
-- Cut the square white 3M double-sided tape in half.![](https://lh7-us.googleusercontent.com/XhN6eNWxhElSezDWt0LjiYdxmP7K0XtceaVpnkR8_FDmJlCFVoJiqNQu4Tw21Si2lLsUwZCXzgGjPdRwk0inSsDPRNFYojgnJ-Zugho2sIf_M7Y1Ve4R7Ak-gTilJ1RGbPyXYOn1t4ysbaVAvqdUdw)
+- Cut the square white 3M double-sided tape in half.![](https://lh7-us.googleusercontent.com/jmN9mamTmEeAQ6L2NhEBHt4o9PktGTd7h1rYuKdX588Zzj0P29hd7NXvQf8QGU23KsNbdvs7X62O9WjGbcq7PSQGH6o7xHginBqRhgzQOrhMaGwTGyKixZEc87hrjya9kRrr6Nixa0RUSBwbAAhsjQ)
 
 - Remove two sides of the protection of the tape and stick in side on the GPS module.
 
-![](https://lh7-us.googleusercontent.com/-gz53GuiTWRSL1Y7KdROoofszjcthKbXUWni871rDzG01hMoyZ8lK8oSWMYreHrWsCmTaBjHhycq2oU5RZi3eSejKJJ0a3xormRfMoCz_hieFfohCPtxFFKw0d1WPrU6U1q_bRTFMLNtbvUH2CC84g)
+![](https://lh7-us.googleusercontent.com/VHCCZEufdGP_OUJZsD6snx8UR2gpol61081mGQMQlwiydKweKzuJzPHA0XYG7x_UP9njSV1BYcFXfqklTr1GOHRoRMnQH38ztcwZ0ey60UnRjQtZ8SidH_DQdKr_dCdMmqPfZZxk-Lgysely6tI7yQ)
 
-- Remove from the other part of the double-sided tape, only one side, and stick that on the sticky part of the first part of the tape. That way, the height of the double-sided tape is “perfect”.![](https://lh7-us.googleusercontent.com/c0Jf-ZJTHhO6vkzTf7qD3_eGPTVkQWBa0PJDUM4tMEGIavvQxtp38SB3pV71rc9xslkLHCrzcbBn943cbt_Y95OQF4avfiFE3jsnI7GfwRKCwP69hEc3ETh-kGIyRVRGV4A17w6Xlu18k4dnYiiOog)
+- Remove from the other part of the double-sided tape, only one side, and stick that on the sticky part of the first part of the tape. That way, the height of the double-sided tape is “perfect”.![](https://lh7-us.googleusercontent.com/ffwSqA_-24VuF5MfV0RZ_KHPUl0QYCamqrc5CVxtszvT6ScfWbqCLv7BDr5gae01_OFSkCcrAFkmYI0pKZ_nwQE-4dQcE61joveD0Nbni34Hs7HxQXm4SOm82uPaQARSQkcbrOO3URm1WyTt2nDBEg)
 
 * Place the GPS module over the pin header and check the alignment. 
 
-![](https://lh7-us.googleusercontent.com/PW33Yz_gKv2LHFtcshhndjiYXED37u0cQ8AtlV66oH4v6EqoUQXUzuAgX-JMYWZr10241hrNHPjvFzhUeipBRI2xSBgOh9H1n1jWDmuiumM306YhyzacbICz0Gnu9uHHRhYVstOtW9sCDygnhGfVww)
+![](https://lh7-us.googleusercontent.com/-yplZiZRtOr85z2BAYqW2J8a2TzZjroTZUKOjXWXIKVU0hB-a8yayCucD6egcsK_bBaB3MVEpjmNnJqi8i-a6UC29HHNR12HsEhLQqbKhyRR9-ypNnqG4UU1izQ2rtttjleW7pq9j1u9cDVUU0d4fw)
 
 - Heat up the pins and the GPS module pads very well. The pads on the GPS module do not easily flow the solder with flux.
 
-![](https://lh7-us.googleusercontent.com/lAkpOgoWV4yxajbXnd94jnIo-sH8qBV_j9hCafYDo9u1CgMWFCzl9hLHvDnTkivqRD52MTR9gvxSd4tHLtG3ZJUiduTD8pXqKV6umPDe64l69HysJBWKjEk6gj7ieSWz0A2yVCRscW5yNbOtzgOe8g)
+![](https://lh7-us.googleusercontent.com/D6vIDrgt4G6wdrzROsUzxlFf_CIERe-mEL_dSrfsQnFfft3U2hP2w0-oeSlWIXEcfrvna7KL_Ug8aWfzlDAT7wBEJcNySm1LBJCiqN48vaSw3JXAZNq-SZJUpNRyv_1luPvxxqyR_YPtfXxldPU8Fg)
 
 - Solder the pins well. And check thoroughly if all are well done.!!
 
-![](https://lh7-us.googleusercontent.com/Md74-bEkN_PwY0ulZrnWBw4SItCj9vMglYD23ZvWsVrgBYlHwm_NC6V48-Tv4M6f1sKV-UerSJHRqaeFfkQjPwzTzCgBDmBJJOl9GZxRMZhkJXtL6yzFYWPBdGYrb_7oEg503p1giDTWyl-1sa2hqA)
+![](https://lh7-us.googleusercontent.com/7z8pLWiIOK8jUZ6DGh3sjJ6l4T7v9CcVMhWJrLHYdTX9mzWjuZzcjEzjqg8-cySgMFKgdzpkdRJVcn_vG3oiAA333-QthJUtUorg7UosxCR4aOESCSP2CbAx7zR2s58I1b299S1yy35xa9VcV-aADg)
 
 - Install the switch on the top of the board:
 
-- ![](https://lh7-us.googleusercontent.com/AmkPTQSnAXmXPbDyfQVDXsuPfOJaeNU7-a_fImxURBu_7uhpNn_oiGIZ6zpOIywytk2kQF219rbZMqfWt2GbPUpYSfZdVIBsCEHB-TCxG9S4wttwc5lojjSvk0swliqNkRA3_FwDW9RfPNxYqR-tCA)
+- ![](https://lh7-us.googleusercontent.com/i533pjMJz7P-48Jg7qTY6yMdrNLy4Ah9EipCBRA1L1P5DDiTDZzjky8cBf-VXKnmmXggTSd-FmtuJz51XlqiV4LtJR0gI1BTpLbHwrOlszqQFi36jb8REdy2PFRK4rTEBhVwfiG2fOv8MfrWbROIBg)
 
 - Flip the board over and solder one pin for the 3 smaller pins first. Check the alignment of the switch
 
 - Solder the remaining two small pins. Then solder the two big outer pins (they need a lot of heating time and a lot of solder) **BE CAREFUL, THE METAL PART OF THE SWITCH WILL BE VERY HOT!!**.
 
-- ![](https://lh7-us.googleusercontent.com/CXtKlTpPSEAQa0Ns7q6iSzNbvxT43JKdzxpR5aXQ8VWx_0b9ywEAoM_roI1eONiOxdIGkSa702G64MX35Ui1QRI3mKHbBylh-5WTD8MEL4puugZ1ZKzbW6FdyYbBrGPTIJnRf_nkBMu1qSDN8fV5pw)
+- ![](https://lh7-us.googleusercontent.com/LBvvUEPOqHFB42qMxAVSVI2ni_WIjrHOVPDHdbSM7irAAcxDLx0SF3p_LcpqHpV9IE5cIK2mWBcTFTPdaHhN5N7Lxo5ckwSkKENcZLgDPaAxP2qk_Psyru5mB5fKwLp2xehpzNudS-_s-R90Y8RMAg)
 
-- ![](https://lh7-us.googleusercontent.com/9YgO1ewFQPZlt_TIHQCL3qMbDfYRPLwt4NV5RFv-VG6lJl-crJHslcD3zDqJ9BG-Xeu7nzMB59XoAwXS4SsW6BzaVBi3ccfz878e8I1zM1g1ZtQEdSZ_JyDcQKcyUjSTKqHDRYm9rLjmj_lHJg1B2A)
+- ![](https://lh7-us.googleusercontent.com/DG8RPQMlgrT73nBDLdgFIEqwu1vyaJxDMQOpbd860i9hKDFF7j7HL6E1ckfd_G2UIaRhH5WlHvcJt9RUG6i8VANgxfzGk94CdRXyaRlAHJguEv0BHw3QtSGJCdotTN2R7KeR-dEwzoVK48oKMmNwEQ)
 
 - Set the switch in the OFF position
 
-- ![](https://lh7-us.googleusercontent.com/5Q1kO5YWpL1CMyFXDeJFN6gbpOnLSkEtu40thCLyQ5z5T9YyFtWPPPH706S4-n9Cg7cuit_cq-wv6QaYUvQ0SvuCj0YkJawAqfoERtZEZRr2v88E3yi1klViZ8TXAgtpY5h37WhFmwowtSbG0BPRAg)
+- ![](https://lh7-us.googleusercontent.com/uLkVtEir-DZzgQ1owPTPOblPXuKI7M9EOVa8dSY0rfnN9cF6W6QqwQufifP2aANgiv25FpEfkVTbCLHVqJ9_tKthKyhJWL2OeMp-XLEeZc5LH0l_CWnMx05Q6R-teD8BrMRfcDlqHgdKSYKOlQwcXA)
 
 - Place the battery holder clip in the holes. With protected batteries, use the left holes. With unprotected (not advisable but up to you to use them) use the right holes. See picture below. 
 
 - Solder one pin (of the three pins) only and check alignment of the battery holder on the top side of the board. You need a lot of heat to get a good solder connection and  **BE CAREFUL, THE BATTER HOLDER WILL BE VERY HOT!!**.
 
-- ![](https://lh7-us.googleusercontent.com/l_tGAfppVHbR2LkCfDVJUM3q_y0ndKUmCPdQJR9mVhq0RM_zECOPOEnsuqk9722w0meqxbRG9fqMyB9imQK6as1lO_8sfpOKmQo-e4hPCK0pJbrqqxSZ5sMjdWDf99pT6ALK0tsnP0f_vmPuFDGiFg)
+- ![](https://lh7-us.googleusercontent.com/aYGWLu6wth1hcU7kbselZva36kc3DBsn3XT843CbKhyZwJDgahHb_L5qyvKevPWtEl0ZgDMLsZXk7aVUpbGXuQZA-ZKPc-J0h4VayVABfx0zIEeWBNW23LBvFVR2gshOFgGzW7mhwX9FGyn53xmoZA)
 
 - The flat bottom of the holder should be touching the board.
 
-- ![](https://lh7-us.googleusercontent.com/RqcIidRIy52XFnH8CCVnEHB3NVbbt5XcSNTw1Ulz1UzHJ4EZYro2IwqlqLsLmf6g81lUwW64FF7gksYIKHDpdKBmZCc2CrLIq9NjaOC0Lbfk9mz_oAYaBc-qKaIJNHVaErsFvCKn6MWrJTnzTWDQOw)
+- ![](https://lh7-us.googleusercontent.com/VnOqK2eRn7p_7-4-sC7xmMfaXfU2vu6aX40mmulr2i6Hum-S1lxWzQxx8uUtL9KZP2vOfPGxmCrsnt3BR4P1FZCKtI42ggDi04S4eXbT5LF02PuvL99qnvMt75vwGDYjSwXzpCfl0G9XrTcbeCNHCg)
 
 - solder the other pins of the battery holder,
 
 - Solder other battery holder. Again, one pin first and check alignment, then solder the other two pins to the board.
 
-- ![](https://lh7-us.googleusercontent.com/x2IynTrAdofX99G3fdPDMVH4U-u4H2L_N4B-xKsLpUcnMmZ5D8s9kexkSECnW69PYHaWgFl2KWnHHssM-fkemTS_iyk4NcGQn_2mmWw7MACq9UtzPqcVcTCHIs-BWew3HFdvyap0JRGSeEwfs1RF6w)
+- ![](https://lh7-us.googleusercontent.com/dSkLMNR6FMYnUV4OLENsCpYKzSbzXWbO_yduWUFL8wi6v-JY734o1cT1XfoSQCuCeyoFjQOQyu2IOlYRkCvsWQ4Qn4VmH4TG8CEmHl2Rj_J7M6ShIOg1V7ORqnGjbUpG0m_WKX1bThvHxkVv7YZxYw)
 
 * Place the grove (white) connector and solder it in place after checking the alignment.
 
-* ![](https://lh7-us.googleusercontent.com/jvO1R30AqZuRl2n59C7fBOkk-8VeOrPB_P-mxNnKP4_sdOfz7lVEQc2ktOtF4J7jzMWs9wXLiFO6ISoPx0x3ikI99vQnmJO8ygj1ojXam898m9m_Xq9Zbsg4plTa3NL2eHaR82XFwDiDAMtUBPcJQA)
+* ![](https://lh7-us.googleusercontent.com/R9bIhnHzqnIISUy8Pbm_50NsQiYkGnAykrA46EJNvmDfc5rjNnq8rn1NxVN5pHLj2FZDW33tH8kAQsxRM5DJWIR2rnWI5HDlVo7DtQ6VuuP46gFIA1Yx_8QIVCJ4SRIgU2fgijX1N-pGbuyOXsKjCg)
 
-- ### **Prepare tube:**<a id="prepare-tube"></a>
+- ### **Prepare tube:**
 
 - **BE ALWAYS CAREFUL WHERE YOU PLACE THE TUBE WHEN THE GRID TOUCHES SOMETHING THE MIRA IS VERY FRAGILE AND CAN EASILY BE PUNCTURE**
 
 - Remove yellow part from round 3M sticker.
 
-![](https://lh7-us.googleusercontent.com/3I_QEo-1spS0VS-KVBpxvZH9d9hkN38GvZyCNSkNbuDKnpy-F1AzN1m-W13xqvVNcHW8qjvcp6GgA4487dhcz460finIDRTo_XB7cLbC8sV5fISIhgBiDlMRScRG2s4MER4lNgDJQdbtL4nEiD2afw)
+![](https://lh7-us.googleusercontent.com/eUZwKQxXazjsB0fXlU9j4MOeTEuhxONm9tTUw3uLt7BQrmneuVUEa1gXQMXLbxYP81jfYT3vQwz6c1A_7HnaJacKai4c9LMk9sOpW7R5ltekY0GSQvvyEtKaru86pmu9zLkfYs5YZxVwtvLW33Q0wQ)
 
 - Place and press firmly on the backside of the tube.
 
-![](https://lh7-us.googleusercontent.com/S_cR-Q22DQBn0dmcrhZsHf7M2bL0mNSjmHiMHPtPLoIkMN1_C304Jo13g4GPzrVEQ25ToXtye6H7vlAIfP_JA0AgujbJVXACBZ6wGsXHDQ-G86DbBVwlqMp6j4OBlYu_ZQhIYY1Uks5dLyfIPXYxaw)
+![](https://lh7-us.googleusercontent.com/KL52R55Pktw3aU_YUUilX1nu8Otglmu3Vc3448GrpgFvsbp1YTjZl5xsOxEkn95Qepm7VOlgiFpdQLyC6967wlCr1dXiHAjlxo8TvyBamTi0UIvgqTpOOgeAYCZoxxuklMt0uMqLSEB7-2N9iT6GTg)
 
 - Remove the backside of the protected gray rubber/foam for the tube. And wrap it around the tube according to the pictures below. Leave the edge about 2 mm from the tube, so when the tube is placed into the black or yellow rubber lining, the rubber will be flushed against the gray proceed foam.
 
-![](https://lh7-us.googleusercontent.com/hMRY9KB-2ljlOMqGuBV4JfBHPKEzV6wqgY-HEl-EBmlgE5vy7TvaZV7QYaRyBScPtGUQjr9bErXv5poLz6wPYc4Ru5n2bVdBdtITEYENvkYi8I2QA6cTduahehns007_MJMA9XopESnLuTeNPqvGKg)
+![](https://lh7-us.googleusercontent.com/mjjPj0JAiANoAG61rn03E_uLpMxr967LGHdsc2LEKNiSHVFTrHj6dgSmx85ufKcTLMuuYWwB83125BOl3CS3gtA-e4U2oiLl_x_wb7jmNcOUlFSFo5kLgShN1i8S3dPLmq0XWU-bUaPRP5Qb0m1wyQ)
 
 - Remove yellow part from rectangle 3M sticker.
 
-![](https://lh7-us.googleusercontent.com/B5liCeNT88-tnMNlG3QqeIa8dPskTUJWTZOZFMBPlbiDZT1MAJRzLPP86WauPDuf3SnRAPq6NFakXfpoNeJU9xKrxsCOQKcOMGc-sV7D9J-m_EUTHpIobLwPYBNlXRKg68_KBEivn04Z6HCpyR32Yw)
+![](https://lh7-us.googleusercontent.com/wuZdfu4F6qkjkCO8mr_ZIsdDZRrypkpSWAHf_UBYJlDEF7nKEW9dnk5Kn7AZoQDvifQm_Q15UWsLItERq5xr6FJris2jOOpuk72OJyOGJ_VPXAeFUUeGBvoRSgEVotpRzmFg7xQeKsp99MjIVK6l-Q)
 
 - Place and press firmly on the place in the picture below. Be sure the two holes on the board are not covered.
 
-****![](https://lh7-us.googleusercontent.com/zb8PvvsRdSAOS07OOXYTJSzzkgZvRDBvOVpupqXcU0Sn_IVlLDTtE9t3iz_Rp0Ux4DxqHs6Jr7v6eRrwQsAfV1XKyD29jk_8UGnpvTEzlVv_E9fiTZFsLMVPqKXr2yLPJR-fd7PVp6wfrHQ3nening)****
+****![](https://lh7-us.googleusercontent.com/LAn7hsgDGkTrp-rN2oM4BTcx6RF_16-EBLdfdBoMu04TlRkccDuKN-5U00isAYW8zeoCSUUyydYTretg3edqNNaiDaQqksInZZu4VfNBJJkfMU6KsxWhD3DnSESnrI7jw9p4WdN1yxaxppVsPBUaxQ)****
 
 **DO NOT TAKE THE RED PARTS OF THE STICKER OFF YET** (that will be later when the tube in placed correctly.)
 
 - Place the tube with the grid down into the case.
 
-![](https://lh7-us.googleusercontent.com/HiQEgVBebtaCMfSfZcbNybz_NgzVmJzpO-BhCDP2HLpf7lQ2orVFkGAN8Q6-IsBCjMy_7nR3xJ2eWGo185LC_cqiKPl1kqjtyYaTdcf4M5tOVgxPqWTyhtg7vsm9OHqXa23Pe9mbXSCHX6F_L-CTMQ)
+![](https://lh7-us.googleusercontent.com/ldMiltPDHYO2V2GWrBvRugjGmVxHtSmawCEKTHImIKmuIxqG9yegcn4Wft0rf-SvlTrgKO6voaEGdeZi6Sr8OTreEJw3EfUjpt-9YYQfSNbPaJs9YOI3XH9lrx0ifHi-hhEQNvMHKBOJ0aLuf_LEoQ)
 
 - Confirm the placement is correct.
 
-![](https://lh7-us.googleusercontent.com/w3khXErpd4e7g7nxoHCsZgTg7_3zM-kks_ORLr8WtSMm2pF0_Ai4Ykh_JzDd74QoPQ_u2ryEH_LHgSwov58fDCWUUKDjZJFZJ6uaQX4-99Pj7Xq-_mCNCwrA31tQy-ft09e69uS4dC6WE0GvZYxSdA)
+![](https://lh7-us.googleusercontent.com/zxHoHW8oR47IfFQGd4m8K3NHM8EjZRvVZZFbbrEj9zVu6_F0LcZWwul9ZRC-USPRrW2sKgB0-RxuuqlEDzaNyxV3mOBqUKxBpN-o6hr8Rhit0DFm1qPq0kzpE7D_OgWAfWQOZAAMXCx_lzQfamsRPQ)
 
 - Put the M3 15 mm screws for mounting the M5StackCore module (display and MPU) in the holes and tighten them. **DO NOT TIGHTEN THEM TOO MUCH. THE DISPLAY CAN BREAK IF THE SCREWS ARE PUNCTURING THE DISPLAY!!**
 
-![](https://lh7-us.googleusercontent.com/rr3FIQw1H2defpuDK9meGWZjudn3RPOuk1pMnsEmlZyOvpqQPZQKtta3tWfD5uU7OEoJzpkay3ug21mRSBSFq0Nvo7mdlVGVGuUkEqNYKooFkleVt0O200f-cgCpW3usVLXkHMTyemok__ihO21Lng)
+![](https://lh7-us.googleusercontent.com/WP2d8qJVn8npDUBdEzS8zonZDszNNllnNXvJkG1Xygxikd1LklHv6-1kYGQEZLZBEyC797dWa-82aubf5xvPPlPHS2ncymJ3ntgrKjHEyRvrEUvUpcywA4P01GuR1WNOtru38kQvX7rG3I5dP-AN1Q)
 
 - Remove the rounded and rectangular red protected tape from the tube and the board.
 
-![](https://lh7-us.googleusercontent.com/DOzZNY2DPW4BPqd_wVAoPg4Des-zl1hjZmMXg2WBfsyd9Rm3IMjvd0PS3MIprIbM7Wd5byh4IP97xH3zcBFydkFjhRRme8w4OZHZfq-eSaoRkE7Xy6YbMa9OTJSi0Hjqd6AgJuLsJmGVDdh4dx2BUA)
+![](https://lh7-us.googleusercontent.com/tAK9qbu4vTl_6KCxLbJu9_AANUIv3DeRWeVOrxRfH7h9aJ5P6FKonqMPMY-88JpDOuCYKPYZWiGyWLNShashFfgQjTBOiqe6wLwtY_jvZM8IowfoPixESyP7Us1-VNumkrm0Q2x7ORUKt7uI9GNLVQ)
 
-![](https://lh7-us.googleusercontent.com/PUTZ2fdGhk0URQSN3mdxur5ZntbP18e_WstnHiDXHwGECYdf2Nf28cvelFZzA-HgrSPGhUfVxLrOOopk3kglj3MxKNQrQ-WiPHJ-ZUwlRu2ECpHbInp9a3Bruzj2tioGT9XG4wfUCjYCPVuMDFI1Ww)
+![](https://lh7-us.googleusercontent.com/SeLXZUTQzjMs7smVBz3Az5jQDWGq75y_BH8EjuYFZ4GQYIbLuS31pnlkzQyVp699nUJLmytXjcTAP_dOzsDQNG-cOc7h0LXzB6m0nMr2PYjzasrOHloMIIUzigYBqqEGbLl7YQf5xy345hkBQtodSw)
 
 - Without moving the tube i the case, place the board in the case and press firmly.
 
-![](https://lh7-us.googleusercontent.com/Wm2IlEhLs3nHz1C7bsoKfAfJ33QRZoWb1_IoM0tJskw2cExKUsVAYlsL9C-8ZlJ8WWBXkwnYVKWC2K9G1DNrME2i30POv0mv3vxBgv2Ct0kTyZBrNGeF3zQJ_1j3IdyYEjKlBHcsBHULPBTAGHrzMA)
+![](https://lh7-us.googleusercontent.com/G66MVgr6tBkYeWhDtExyTI_L4F9WMSn640mJmD7ZAaIlbnbtqZ4Vf7Qztuv1qmLghT5n9heGG3fPgJpnkV4iSTNxBhA8g_ddotIqES7zzv95IV7D42pt10uyHH2jGdg6_CFXBwQ35yYs3S45UwpaXw)
 
 - Confirm that the top of the rubber liner is 2 mm above the board.
 
-![](https://lh7-us.googleusercontent.com/2AnXAJFequx-5X69rns2UEeQffthVv6xmDRfN4kslIpT47x5AjTCXzhDuwBZsRD48XgxJ4F8_1v5aClMgHYq3e2j2SCYJehXxogpRSNlu4SawKwlMRpMniq9Hz4kH9uv2AVU9BBa2baa-qnJ16jN9Q)
+![](https://lh7-us.googleusercontent.com/C3TSucTJMQ4HlVzKCvCAo1qTm1jFV6st0OQtBdpIO0KqM_XzPXgDkOO-MejxJfN_PiPxOHiKHkOXZoHE0XAxawhLGCFdxxEhH9MN-JUoMH48WtsMhXuRgKelymnwl2deVPF26PJTE2La2-iZ-_HKqQ)
 
 - The bottom of the case should like this.
 
-![](https://lh7-us.googleusercontent.com/aIakUP7g_qXZHlj4jnBe1MkhNP90GTOjQjsKbCetlmGwU-kUTyVhhtkwxq9CCDKCacVd75HUQ_cnc5kLjRxqYp7Ss7wMGgFgx_3LK6FkNLDlD-HC-YkooMN96xOC8ABJbZX4neLrAlwj1Zx6xkoJtA)
+![](https://lh7-us.googleusercontent.com/5i5UaE38h7uqoGZR7-8WeKyI7hSdiszNKt5b5nk4e9-QEvsCA7DLfIcluM2Bm1PSf5m0Ba22l_JJizO78lWG5EJ4smL2d7xZk1a2eB99OsB6PohLIxMdTNaZsWuBjs1YkWvYmF8RaTW-1_QoRqe1yQ)
 
-- ### **Connecting the cathode of the tube to the safepulse.**<a id="connecting-the-cathode-of-the-tube-to-the-safepulse"></a>
+- ### **Connecting the cathode of the tube to the safepulse.**
 
 - Prepare the “ground” cathode wire of the tube.
 
-![](https://lh7-us.googleusercontent.com/mdjIcIF6XDmGVfpmMIErjkJoHFX8fsC_og0hf1HgnUudNQppAEYkcXOX8bawKT8k3r7N5NUmkkT0aIpqp9fwEqIrYuVWbMF8VyV0JAKft1cNKG75L2Bq-JP6A3mCSF4ryEbO4Dhg9qylcAqJDS4JJg)
+![](https://lh7-us.googleusercontent.com/dSrNaahtTEcIaUVLM7e4PtXXUWcn4yqpejqNBlqIMnINke7sCNFoZ_u3o4VJSgCccIOKeYnD7u_qb44_jBXy0xWhPAIhk0tSTabQd506M00430oBmsL2MRiEuL6WXOFkeTm5Q3iirQ1AAkh-kxFF9g)
 
-![](https://lh7-us.googleusercontent.com/5fxNX8ouK_mXl0_cCxuwQEuN1DtmTgEytGaeBKfOK0ZO5BhsAT1AYIL_9tu1JUYJrewc5tCCATYiq-S49YD-SLw2N5d-u8m5QWNTRjYUL7GP5RTzE4Mgk12S4bbwjo5F3zrI3GO9ewFLWoo5NjJlCQ)
+![](https://lh7-us.googleusercontent.com/Qx-NYOYzUTjiBxPsFBwtldMroVoB0zTcgwp2Pj7duYDvjqQ31VOGTm2LgiP-zMbpdwXArbtpjo-vcH6d7RrslUE2jBL0perz988NsMOjI233syj19JFL6r90or3PSjdSKNylt0eZz2p1ewOcRXbX6w)
 
 Add the yellow high voltage warning sticker
 
-![](https://lh7-us.googleusercontent.com/ey17TNUmjxrMCwG8vPkb27I6K0lu94DRE2VsikFQUaPAzS7uW66hOYaPsxriMGBRhumdTbT5V_296yB8kcX63zbHMRHCYEN52QtvdzTRxKDrSbtBnws7By7vyfsm8SxaKMPU5ucw7dMjqTJH3m2Tvg)
+![](https://lh7-us.googleusercontent.com/dcfpAnBP0_6gOm_ukZz8d--FOu938t-U-5R2EmP0FxAqP22I5DZCgDiT276_5eMOnFBr1k3IrVYHTMIdTRTPx1wmHac-jl18PKUG3jp9MDTwt6G9cx7neRGgxvu6S7ea3-Tthf39uravIFxX-1zxFQ)
 
-- ### **Inner liner preparations:**<a id="inner-liner-preparations"></a>
+- Connect the anode connector (red wire) with the anode of the tube
 
-![](https://lh7-us.googleusercontent.com/eiPb72QWgKGHJ2-B35YyEMxgVDgAw8_tzzxTZj6MO8oJnw0vifJMkKI5qQlE-hkUQlqVlPKsMJQ79_7yBqXD_HGQzMxWD88ej9Na33RSxBA1JMdMOGKSeta8Gi0rGXZ4-LK1kTGWyX0MBuaQ_cGbKg)
+* SD Card insert
 
-SD Card insert
+![](https://lh7-us.googleusercontent.com/DEd1tWdPIOHC2NSWz8bpzvE9feTtaatE_CJsFZ3hWOQ3dnmYWR_rgXxEZO7ai_vGW3qLD-B41ljvY9bXllcCtYGu4QyK9qHKIeFcBuqFzWcAVmp8q7yP4ipDt8MnAEpOQ59uBL0OyExRJNumK6N1WA) ![](https://lh7-us.googleusercontent.com/oiPRgGzCrvgJcgamQc7RBprQxTF5I3TD9Q4KAvhZb3JDuN-yn8Ba513tBPLScTcbQDHukfuyrQbmaNin6x-Srxs_H_0kXM9C3_ja9PJFFHwMjTPRgDe6noPpDQHeMPOBA3rZsU0jCOIafKGWV-WZ9A)
 
-![](https://lh7-us.googleusercontent.com/ARYhhp9yX1ZIHFOtfFihEpC7snEInQTB58yOx3vGk-ZFTHBzNvwPih2ab4KXW2Jwjkubnt27jZ7wLWeKT-F8jq79w3wIBoJ1GppUFHT0PXLmulueHwQFjT472itGhO_XgCRW8jCkBz0OOcXBajs4MA) ![](https://lh7-us.googleusercontent.com/dqost2KC48mRbv3RRRi26VgmArR20JXU0UICytai_nnrFehTZENVQOVNB8k-TG9QxDaib1Os6yQlMjd8_zRDMyjz2e8vLBA7i-d4QQ1u7_gbXtBsKJ8I390YCVStdVHGmBb4Q1wB5uYjjXpDtbjZ5A)
-
-- ### **Case Preparation:**<a id="case-preparation"></a>
+- ### **Case Preparation:**
 
   - Cut a small hole for USB-C connector of the QI receiver to go through.
 
   - Take backside of Safecast black sticker off and place it over the bottom top part of the QI changer (see Picture)
 
-  - ![](https://lh7-us.googleusercontent.com/qMbEr8igKalAWj8aAONNsbXbPvYRcJ-M_j7QTu9WrulMsjsEjX9KCXPHYB_AKiG_bZMUnVLNf7H8rACm-JBhbDQiNgkYjlpMjogpVBeUWLQkwbUb5Q2ilLlFbtig_51bIu2zmB2xGVWRSeNoL74QsA)
+  - ![](https://lh7-us.googleusercontent.com/7UV220VwYtFNVrKsDG7HlcDmUwgAouxT1XZXPd-Ud_usqiLWQnwBe0loQIUCsci5bDJnEvuIaqxyizXgfduEIqhJb_G3ZzdCMwl43J0L2iEdwnsSxPevZcHiB8c3nPqAzNi-sAN_SL9IyW94Hyof-Q)
 
-  - ### ****![](https://lh7-us.googleusercontent.com/3rw3wM4FVoXLoOILVAmClnGjAvJVFIUsHKPFY9s3dTxppQQe9MLoTBB8JocKwNNovxmt8U_8Crq1s07flg_283RTjfmDHObtl_As04-flgU0e1ygDdlwzBR77DxkNta79JBXsnfVBsPgOC6QJiIFsg)****<a id="-1"></a>
+  - ![](https://lh7-us.googleusercontent.com/tY7HLtk1d3LKT38c7fVM2fHufwAhXuCyVQu6Mw97ZKyvST8RQZZpWxjn-c9lQMFd8pqgiaKMVhZF3d2tWNC6o5EZLZ5wYokXlOoUgT6-tcTFIxuMy1PNkqIvCnUmFaR2j51zIRybgB4xS--c8OfN0A)
 
-  - ![](https://lh7-us.googleusercontent.com/b3yPyMUVXw1NjBlxAM4AxGTLeDsSGEq_OLMUOXgYCYqd8i97fXYpFJEzLmPGRFaqgx4IYYRyrTsHbPN0IkGw8BQJimDQrxhYSGdMQGhcuqJY4zgv-LEl8zXKeZsz3D8Scqc6KLQDAZCsA6FPtlLFgg)
+  - ![](https://lh7-us.googleusercontent.com/ThdNlTc8v1cUeZot9peaZEA_veSymrr9F8yclE-9tEq2yd1_c6UhLffTY9ewKfgJOS8kbN9OO5wCpiOmZgwlHAicrIVO0ZpPJrQiutwlrh4Lvv6oE9OOlyPm-jjhqRHAqsn53kaJx2YKc5vS81N3tg)
 
   - Add a protected piece of tape on the + side of the battery holder. To prevent a short if the bGeigieZen is placed on it’s side on a metal conducting surface.
 
-![](https://lh7-us.googleusercontent.com/uRG3z87-t-wlfxdPtX_HGC4-wQKx4_S2SOqRhrfwt3IjeiZG5rPr-2e8sySjuCHqKn-0E7O1JTpPtIIt4JI73SwtJmytwmPY1-ORGbrTFJFXnAcChO7zjOxed7UBT8uTq49L_IPdE9r852EdGXrdIg)
+![](https://lh7-us.googleusercontent.com/CI3YJyhNhkylBNKWt4SCNbHY0O08z4fVxnmdtLI3vm-pvKs_WfSQwuf6rrsZzGZcvCTc9CrN_aBuU8R_Sh8q3wQUwjcWvLZMHVPS85m6j5X0rKYqaz_fsQ-JhOcPYEuvxmXZEV9s7yEwdE15b8Hajw)
 
-- ### **Case closure checks:**<a id="case-closure-checks"></a>
+- ### **Case closure checks:**
 
   - Test closing the case. If proper made, you should not hear a “hard” click (when the M5StackCore 2 hits the upper part of the Pelican 1015 case. The sound should be a soft “rubber touching the case” sound.
 
-* ### **Software install/M5Burner**<a id="software-installm5burner"></a>
 
-  - Download the Burning tool from following website:\
-    <https://docs.m5stack.com/en/download>
+## Software install/M5Burner
 
-  - Choose your operating system and download the “UIFLOW FIRMWARE BURNING TOOL”\
-    ![](https://lh7-us.googleusercontent.com/P6_u2u7uskPe4gtz1d0K5ZHrtiQnKCehrp-uOE7mxgL6m8L7xxDG-uVa9kOhc94M3podwVFbyRuZ11GpX2rMJHarxhP6t6GG9ucZ4N04NPPx8Ybug4GKZCSlTt455CwcaFUr7Oq_CoOKnuwEeEZ1Cg)
+- Download the Burning tool from following website:\
+  <https://docs.m5stack.com/en/download>
 
-- For Windows users, unpack the .zip Folder and open the M5Burner.exe 
+- Choose your operating system and download the “UIFLOW FIRMWARE BURNING TOOL”\
+  ![](https://lh7-us.googleusercontent.com/ImSR48gydjMnswCMTAr6_DMHp122Efvvd95kS7Xe1o2SvICJaAMRXKfD3MnHtlHq8xuiyZuTScdKEJrHnpGIhmTVp19B1xQ8LcutoQaFlQxfzoe48jRwD7vJ2EyMQXvd4v3FZEieUiNIwccWaTXvcA)
 
-- ![](https://lh7-us.googleusercontent.com/jZkFUCGmZIm1tcwFRA6xEimKJQRaJQKiDlWQfYVumjLZEN-vpy4jJrScleOotkTHGUxzWoBw_2ps9Q_5vxYx1umGZor-ikEeXtnxHyrUcqqP4Hd3U9ZahnyS_uFnfCQLnCW3u7oHVaZIF71PrG4g_g)
+* For Windows users, unpack the .zip Folder and open the M5Burner.exe 
 
-- For Linux users, unzip and double-click on the M5burner.
+* ![](https://lh7-us.googleusercontent.com/7ARZjlPUei9DpQG3v4ZTHEzvj57tky3YTfwOCzsO_fRgtIYO5HwB7X7pqVSCkSHckkDDrRGNyP49RLzCTru6qCk56S18UbG1Co657NS0TeGsIm9n6bGRLOb15rkX2AKw5ghW-dCnFzjxJ0tdzoAKKQ)
 
-- ![](https://lh7-us.googleusercontent.com/d0z3acY9nQqKTRCWvif12aNh6n_WvVBcexrVWZO8eFzRilavUkSG0aDJ5Z4Ctm_vy5JDM07GpGYWbNitT2x_0KbWwdmMGqRG8IHUsgT2YHK5ysH-tLvltGdbDjN4_zVPvQkDzIFTRzLLd60XENNJ4Q)
+* For Linux users, unzip and double-click on the M5burner.
 
-- If you have a M5StackCore Gray with 3 hardware buttons (not M5StackCore2 or AWS) select Core otherwise select Core2 or Tough (software touchscreen buttons)
+* ![](https://lh7-us.googleusercontent.com/3RurGNMsYa9Gtyx9fLU4oKvmBc0FWz8oYtIXbK1LlxA_rA-iC0CVXJvIqmdjLgA1LdyNwIg3HM52jPC9cyMpRFOCNtRfrLl_tdHorOKXJNMcshgOsR4L35MycKx9nkhMl3b2duPWBVIHSQp-7frMiQ)
 
-- Use the search-function and search for “Zen”\
-  ![](https://lh7-us.googleusercontent.com/nOakw3yGp332E71a3iZZ456BvvF96olztRXcY6kva2u0J3ix72NzGHYxtwNiC1P0rfe1nVk_ene1z3O0cDPbSKvrDYf0K9240VOgiGburyINlogHiQnXRYK_K1cTb648PW_26Yp3e0afEeu67m8OKg)
+* If you have a M5StackCore Gray with 3 hardware buttons (not M5StackCore2 or AWS) select Core otherwise select Core2 or Tough (software touchscreen buttons)
 
-- Select the latest version (the highest number) for your board (V3.x.x board run V3.x.x firmware). 
+* Use the search-function and search for “Zen”\
+  ![](https://lh7-us.googleusercontent.com/wa59x51kinrFnhKB6IzpjDjHX0UCs1jGcuV4-4P4HCjPK3T-nKlblWrO11fS93Y1zzV9z-R9MBrlvA65txF8ulLpnwL21JUEDzyBotq-moyTDfQCFR0Qz3PPpB3zxQE1YEWtUp6b5A8pvEYjgdxhbw)
 
-- Hit the Download-Button
+* Select the latest version (the highest number) for your board (V3.x.x board run V3.x.x firmware). 
 
-- Connect the M5Stack with a USB-C cable (not the charging port of the blue PCB). The M5Stack should switch on and the Burning-Software should detect the M5Stack and display a message (PICTURE?)
+* Hit the Download-Button
 
-- Press the Burn-Button
+* Connect the M5Stack with a USB-C cable (not the charging port of the blue PCB). The M5Stack should switch on and the Burning-Software should detect the M5Stack and display a message (PICTURE?)
 
-- Wait till flashing is finished
+* Press the Burn-Button
 
-- Update should be complete now
+* Wait till flashing is finished
+
+* Update should be complete now
