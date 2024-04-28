@@ -42,7 +42,7 @@ Your Zen's built-in configuration server will appear on the WiFi network. The pa
 
 * Don't add invalid lines to log files: Optionally log all measurements even without time or position information, or no radiation counts. The default for the gGeigie Nano is to wait until the GPS receiver provides time and location.  _(?? HOW TO DESCRIBE THAT IT'S ALRIGHT TO MAKE MEASUREMENTS BEFORE GPS FIRST FIX BECAUSE THE DATABASE WON'T RECORD MEASUREMENTS WITHOUT A POSITION ??)_
 
-### 4.2.1 - Connection
+### 4.2.2 - Connection
 Update the network connection parameters to use the built-in access point or to log measurements directly over the Internet.
 * bGeigieZen password: The password for the WiFi access point when starting the bGeigieZen configuration server. Keep the default "safecast". The network name of your bGeigie Zen access point is based on its ID number: bgeigiezen-_5nnn_ .
 * WiFi network name: your local WiFi network name. This is the network that your Zen would use to log measurements over the Internet.
@@ -55,9 +55,9 @@ Enter the latitude and longitude that will be reported for measurements made in 
 * Fixed mode longitude, as +-DDD.dddddd in the range +-180. Positive numbers are east of the prime meridian.
 * Last known location shows the current or last known location from the GPS module. Click the Apply link to transfer this location to the Fixed mode position.
 
-### 4.2.1 - Update firmware
+### 4.2.4 - Update firmware
 Update the firmware in the controller. This option is not yet available.
 
-### 4.2.1 - Github
-This link will redirect your browser to the bGeigie Zen project on the GitHub source code repository.
+### 4.2.5 - Github
+This link will redirect your browser to the [Safecast bGeigie Zen](https://github.com/Safecast/bGeigieZen) project on the GitHub.com source code repository.
 
