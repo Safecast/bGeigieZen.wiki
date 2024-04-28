@@ -60,29 +60,15 @@ Use clear nail polish or "nail top coat," without glitter or other anything like
 
 # Index:
 
-[**General: ****1**](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.ev6y6ceeuvzf)
-
-[**Index: ****3**](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.nk2bk7a29qoi)
-
-[● Parts check: 3](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.fdeut4am0d3)
-
-[● Remove the backplate of the M5Stack: 4](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.3dptvovfx7ou)
-
-[● Basic solder instructions: 5](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.4rbhq2jkl9o6)
-
-[● Solder the board with pins only. 5](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.6zfsmga3i84g)
-
-[● Prepare the next group of parts to be soldered (see picture below for the parts): 10](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.1g2hc7z39on)
-
-[● Prepare tube: 15](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.11pfw7ylkz7g)
-
-[● Connecting the cathode of the tube to the safepulse. 19](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.34m3u6hiq31y)
-
-[● Case Preparation: 20](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.sgk3eq7iwwa4)
-
-[● Case closure checks: 21](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.ccq39eqev3t)
-
-[Software install/M5Burner 22](https://docs.google.com/document/d/12TYUaHMUvgCJ3pYCgbkrjyNs0sRlNbS_9Z76aBY7TlU/edit#heading=h.zceocfr621qi)
+Index:	
+* Parts check:	
+* Remove the backplate of the M5Stack:	
+* Basic solder instructions:	
+* Solder the board with pins only.	
+* Prepare the next group of parts to be soldered (see picture below for the parts):	
+* Prepare tube:	
+* Connecting the cathode of the tube to the safepulse.	
+* Case Preparation:	
 
 
 ##
