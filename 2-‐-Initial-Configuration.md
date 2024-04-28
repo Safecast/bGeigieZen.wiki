@@ -30,7 +30,7 @@ The SAFEZEN.TXT file provides your Zen with its basic configuration. It can be e
 
 - **version**=3.1.1 The version follows the "Major”, “Minor”, “Patch” convention. In a Major revision, the device operation changes significantly over the previous major version. In a minor revision, there are minor changes to the way the device operates. In a patch, there are no visible changes, but some software defects have been corrected.
 
-- **device\_id**=5nnn The device identification number. Safecast bGeigie Zens are numbered 5001 to 5999.
+- **device\_id**=5nnn The device identification number. Safecast bGeigie Zens are numbered 5001 to 5999. The number was assigned when your Zen kit (or completed unit) was sent to you. Please do not change the ID.
 
 - **api\_key**=20\_CHARACTER\_API\_KEY Safecast API key to submit measurements directly over the network. Obtain yours from the [Safecast API web pages](https://api.safecast.org/).
 
