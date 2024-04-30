@@ -36,6 +36,7 @@ more of it.
 * Robin Scheibler
 * Jelle Bouwhuis
 * Louis Bertrand
+* Michael Beakes
 * Pato Montalvo
 * Shu Takahashi
 
