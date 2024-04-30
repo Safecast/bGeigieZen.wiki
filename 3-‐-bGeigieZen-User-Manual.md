@@ -3,6 +3,7 @@
 _(Style notes to writers and editors: address the user directly "your bGeigie Zen" or imperative "Press the Menu button", avoid passive "the options are shown..." should be "the screen show the options...")_
 
 _Use ?? two question marks to flag Todos and open questions_
+_Use ?-? two question marks with minus sig between them to flag chnaged/updated Todos and open questions that needs to be checked_
 
 Now that you have a working bGeigie Zen, you can now make measurements and contribute to the Safecast database. 
 
