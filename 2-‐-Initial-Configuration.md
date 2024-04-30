@@ -1,7 +1,7 @@
 _(Issues here??)_
 * _(Is there a difference between cold start and hot start, other than for GNSS time to first fix ??)_
 * _(Can Fixed mode work if there is no SD card loaded?? If the NVRAM is good, is that enough information for Fixed mode??)_
-* _(MAX SIZE OF uSD Card in FAT32 format??)_
+* _(MAX SIZE OF uSD Card in FAT32 is 4GB?-?)_
 
 Your Zen needs to load its ID number and some operating parameters from the SD card inserted in the card slot of the controller module. The essential configuration information is given in the file `SAFEZEN.TXT`, which you must prepare before first use. The contents of the SAFEZEN.TXT file are given below.<a id="initial-zen-configuration-files-and-setup"></a>
 
