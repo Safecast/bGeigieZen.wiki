@@ -1,3 +1,9 @@
+**DO NOT EDIT HERE. MOVED OVER TO GOOGLE DOC:**
+
+**https://docs.google.com/document/d/1dL5jwEKXLMV9gy2V1ZsIVTf527sxFkMO4g-TruKSTp0**
+
+
+
 # bGeigie Zen User Manual
 
 _(Style notes to writers and editors: address the user directly "your bGeigie Zen" or imperative "Press the Menu button", avoid passive "the options are shown..." should be "the screen show the options...")_
