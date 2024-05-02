@@ -1,3 +1,8 @@
+**DO NOT EDIT HERE. MOVED OVER TO GOOGLE DOC:**
+
+**https://docs.google.com/document/d/1dL5jwEKXLMV9gy2V1ZsIVTf527sxFkMO4g-TruKSTp0**
+
+
 Your Zen has many operating modes and options configurable with the built-in Web server. From the Settings screen, you may launch the server on the local WiFi network or, if no network is available, on its own WiFi access point. Settings critical to measurements are saved in the `SAFEZEN.TXT` file, while non-critical usability settings are saved to the controller's memory (non-volatile RAM).
 
 Note: the device ID may not be changed from the Web configuration server.
