@@ -1,3 +1,7 @@
+**DO NOT EDIT HERE. MOVED OVER TO GOOGLE DOC:**
+**https://docs.google.com/document/d/1dL5jwEKXLMV9gy2V1ZsIVTf527sxFkMO4g-TruKSTp0**
+
+
 _(Issues here??)_
 * _(Is there a difference between cold start and hot start, other than for GNSS time to first fix ??)_
 * _(Can Fixed mode work if there is no SD card loaded?? If the NVRAM is good, is that enough information for Fixed mode??)_
