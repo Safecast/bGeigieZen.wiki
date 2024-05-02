@@ -1,3 +1,7 @@
+**DO NOT EDIT HERE. MOVED OVER TO GOOGLE DOC:**
+
+**https://docs.google.com/document/d/1dL5jwEKXLMV9gy2V1ZsIVTf527sxFkMO4g-TruKSTp0**
+
 Your bGeigie Zen is an instrument to measure and log ionizing radiation. This chapter explains the basics of radiation and its measurement.
 
 _(Can we get a nice general explanation of radiation and measurement from an authoritative source and reprint with permission?? Better than reinventing.)_
