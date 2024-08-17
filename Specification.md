@@ -114,19 +114,17 @@ Send it to a verified by Safecast engineer/company for servicing
 
 ### Kit at home
 
-I receive a friendly, brightly colored box in the mail
+I receive a friendly, clean white box in the mail with safecast sticker on it
 
 Inside the box is a letter from Safecast welcoming me to the Safecast community
 
-There are 4 labeled parts bags and instructions with pictures of the parts
-
-There’s a link on the instructions to a YouTube video. I start the video, and I’m welcomed again to the community and then explains to me everything in the box.
+There’s a link on the instructions to the website
 
 I pull everything out of the box as it’s explained. Once I’m familiar with the parts, I’m ready to assemble.
 
-The device blinks red, blue, and yellow and there is a clicking sound, Yaay. I’m delighted with what a mad builder I am.
-
+Connected the USC-C cable to the display and 
+The display blinks, show the welcome menu, Yaay. I’m delighted with what a mad builder I am.
 
 I put the device inside the pelican case and close the lid. I place it on my spaceship and launch into space.
 
-I’m reminded to upload my data. I open the app and upload my data.
+I’m reminded to upload my data. I upload my data.
